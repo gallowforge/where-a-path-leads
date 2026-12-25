@@ -1,0 +1,18 @@
+{
+ "inputs": {
+  "analysis.py": "fe511ba49ef27ed5a6607a7cc457b51da1394de8c7ebf7f581596057678fe3dd",
+  "data/after.json": "fda27a9cbdecefa25bc5cd639b755f59f1c86b3fd51fe8e1f07b5744204982cf",
+  "data/doors.json": "e5745b46c5c41066f114169104f92879a3c8be72bbca83166a34e20d2e7bf956",
+  "data/functions.py": "6bb84ff888ac3977a7322af85cc77d28b2169d3c76f8bb0541ab2833a609b899",
+  "data/predictions.json": "5735ef63cf75af5bb3c1bb2541023a6f04bd014a5b3380a4eea600442b063c60",
+  "data/quotes.json": "b90f1b91ef5bd5615071eb2ab42098e051a0229231a7788526b03b20366e1003",
+  "data/shown.json": "d59140f3c948b44bbc766ba57c11fc632676c7471743cad91955d916cc8cbe45",
+  "data/tally.json": "c1f9fa244d23e7628dfceab6d0f268552a7c7abe0507ccfe92cb206027832dbf",
+  "data/whole.json": "5163934992907c50c9e1cf0a07656abf924f222c81a60897138dc668862ee5a3"
+ },
+ "outputs": {
+  "derived/answers.json": "25616edbebd8ca2e7c5f77be5af45b3f2673f09a05010a9c45d0763d798e1673",
+  "derived/field.json": "998dd88c78d843fe05d104c517c361a08953418d5a57c8d886d7c3557fb7e155",
+  "derived/results.json": "aa504bd150c75ece71cfaa2f6a9892494b9bb7a491e24c644f00641280e7de1a"
+ }
+}

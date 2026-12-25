@@ -1,0 +1,174 @@
+{
+ "paths": 69904,
+ "ends": {
+  "there": 17568,
+  "new": 4538,
+  "nowhere": 47798
+ },
+ "inside": 6430,
+ "outside": 15676,
+ "made by mkdir": 146,
+ "different answers to one path, at most": 5,
+ "all functions agree": 532,
+ "alike": [
+  [
+   "c-realpath",
+   "cpp-canonical",
+   "go-evalsymlinks",
+   "java-torealpath",
+   "node-realpath",
+   "node-realpath-native",
+   "perl-fast_abs_path",
+   "php-realpath",
+   "python-realpath-strict",
+   "python-resolve-strict",
+   "ruby-realpath",
+   "rust-canonicalize",
+   "shell-realpath-e"
+  ],
+  [
+   "cpp-lexically_normal",
+   "cs-getfullpath",
+   "go-clean",
+   "java-normalize",
+   "node-resolve",
+   "python-normpath",
+   "ruby-expand_path",
+   "ruby-cleanpath",
+   "shell-realpath-ms"
+  ],
+  [
+   "cpp-weakly_canonical",
+   "java-getcanonicalpath"
+  ],
+  [
+   "cs-resolvelinktarget"
+  ],
+  [
+   "perl-realpath",
+   "ruby-realdirpath"
+  ],
+  [
+   "python-realpath",
+   "python-realpath-missing",
+   "python-resolve",
+   "shell-realpath",
+   "shell-realpath-m"
+  ]
+ ],
+ "answers changed without the tree": {
+  "c-realpath": 17568,
+  "cpp-lexically_normal": 0,
+  "cpp-canonical": 17568,
+  "cpp-weakly_canonical": 46503,
+  "cs-getfullpath": 0,
+  "cs-resolvelinktarget": 20496,
+  "go-clean": 0,
+  "go-evalsymlinks": 17568,
+  "java-normalize": 0,
+  "java-torealpath": 17714,
+  "java-getcanonicalpath": 46040,
+  "node-resolve": 0,
+  "node-realpath": 18354,
+  "node-realpath-native": 17568,
+  "perl-realpath": 22821,
+  "perl-fast_abs_path": 17568,
+  "php-realpath": 17568,
+  "python-normpath": 0,
+  "python-realpath": 52701,
+  "python-realpath-strict": 17568,
+  "python-realpath-missing": 63816,
+  "python-resolve": 52701,
+  "python-resolve-strict": 17890,
+  "ruby-expand_path": 0,
+  "ruby-cleanpath": 0,
+  "ruby-realpath": 18354,
+  "ruby-realdirpath": 22821,
+  "rust-canonicalize": 17568,
+  "shell-realpath": 22398,
+  "shell-realpath-e": 17568,
+  "shell-realpath-m": 52701,
+  "shell-realpath-ms": 0,
+  "node24-realpath": 20528,
+  "node24-realpath-native": 17568
+ },
+ "shorter": {
+  "1": {
+   "tiles": 224,
+   "other than with all": [
+    "cs-resolvelinktarget | new | link to nothing",
+    "cs-resolvelinktarget | there | link",
+    "perl-realpath | new | names only",
+    "ruby-realdirpath | new | names only"
+   ]
+  },
+  "2": {
+   "tiles": 416,
+   "other than with all": [
+    "c-realpath | new | ..",
+    "c-realpath | new | link through link/..",
+    "cpp-canonical | new | ..",
+    "cpp-canonical | new | link through link/..",
+    "cs-resolvelinktarget | new | ..",
+    "cs-resolvelinktarget | new | link through link/..",
+    "go-evalsymlinks | new | ..",
+    "go-evalsymlinks | new | link through link/..",
+    "java-torealpath | new | ..",
+    "java-torealpath | new | link through link/..",
+    "node-realpath | new | ..",
+    "node-realpath | new | link through link/..",
+    "node-realpath-native | new | ..",
+    "node-realpath-native | new | link through link/..",
+    "perl-fast_abs_path | new | ..",
+    "perl-fast_abs_path | new | link through link/..",
+    "perl-realpath | new | ..",
+    "perl-realpath | new | link",
+    "perl-realpath | new | link through link/..",
+    "php-realpath | new | ..",
+    "php-realpath | new | link through link/..",
+    "python-realpath-strict | new | ..",
+    "python-realpath-strict | new | link through link/..",
+    "python-resolve-strict | new | ..",
+    "python-resolve-strict | new | link through link/..",
+    "ruby-realdirpath | new | ..",
+    "ruby-realdirpath | new | link",
+    "ruby-realdirpath | new | link through link/..",
+    "ruby-realpath | new | ..",
+    "ruby-realpath | new | link through link/..",
+    "rust-canonicalize | new | ..",
+    "rust-canonicalize | new | link through link/..",
+    "shell-realpath-e | new | ..",
+    "shell-realpath-e | new | link through link/.."
+   ]
+  },
+  "3": {
+   "tiles": 448,
+   "other than with all": [
+    "perl-realpath | new | ..",
+    "perl-realpath | new | link through link/..",
+    "perl-realpath | new | link, then ..",
+    "ruby-realdirpath | new | ..",
+    "ruby-realdirpath | new | link through link/..",
+    "ruby-realdirpath | new | link, then .."
+   ]
+  }
+ },
+ "versions": {
+  "Linux": "7.3.10",
+  "C": "glibc 2.44",
+  "C++": "libstdc++ of GCC 16.2.1",
+  "C#": ".NET 10.0.16 ",
+  "Go": "1.27.5",
+  "Java": "OpenJDK 25.0.5.1 (Temurin)",
+  "Node.js": "26.15.1",
+  "Perl": "5.44.0, Cwd 3.95",
+  "PHP": "8.6.1",
+  "Python": "3.14.10",
+  "Ruby": "3.4.13",
+  "Rust": "1.101.0",
+  "Shell": "GNU coreutils 9.12"
+ },
+ "words": 16,
+ "length": 4,
+ "entries": 661
+}

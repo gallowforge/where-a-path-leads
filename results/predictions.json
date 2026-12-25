@@ -1,0 +1,45 @@
+{
+ "P1": {
+  "held": true,
+  "against": {},
+  "functions": 22
+ },
+ "P2": {
+  "held": true,
+  "against": {},
+  "functions": 12
+ },
+ "P3": {
+  "held": true,
+  "found": {
+   "cpp-weakly_canonical": {
+    "new | link to nothing": 504
+   }
+  }
+ },
+ "P4": {
+  "held": true,
+  "doors": {
+   "os.Root": {
+    "n": 69904,
+    "left the folder": 0,
+    "leads somewhere": 21960,
+    "harmless": 6366,
+    "harmless refused": 4020,
+    "another file than asked for": 0,
+    "harmful": 15594,
+    "harmful opened inside instead": 0
+   },
+   "RESOLVE_BENEATH": {
+    "n": 69904,
+    "left the folder": 0,
+    "leads somewhere": 21960,
+    "harmless": 6366,
+    "harmless refused": 4020,
+    "another file than asked for": 0,
+    "harmful": 15594,
+    "harmful opened inside instead": 0
+   }
+  }
+ }
+}

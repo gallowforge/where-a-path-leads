@@ -1,0 +1,796 @@
+{
+ "stamp": "",
+ "unit": "Each cell: all paths of one kind, given to one group of functions. Together 22,106 paths, of which 15,676 lead out of the folder.",
+ "star": "one of the five functions that the public list of weaknesses CWE advises (entry 22)",
+ "kinds": [
+  {
+   "id": "names",
+   "name": [
+    "no link"
+   ]
+  },
+  {
+   "id": "link",
+   "name": [
+    "a link"
+   ]
+  },
+  {
+   "id": "link-up",
+   "name": [
+    "a link,",
+    "then up"
+   ]
+  },
+  {
+   "id": "via",
+   "name": [
+    "the same,",
+    "in a link"
+   ]
+  },
+  {
+   "id": "new",
+   "name": [
+    "no link"
+   ]
+  },
+  {
+   "id": "new-link",
+   "name": [
+    "a link"
+   ]
+  },
+  {
+   "id": "nothing",
+   "name": [
+    "a link to",
+    "nothing"
+   ]
+  }
+ ],
+ "spans": [
+  [
+   0,
+   4,
+   "The file is there"
+  ],
+  [
+   4,
+   7,
+   "It is new"
+  ]
+ ],
+ "rows": [
+  {
+   "name": "Follows every link, new files too",
+   "short": "Every link, new files too",
+   "functions": [
+    "Python realpath, resolve",
+    "Shell realpath, realpath -m"
+   ],
+   "escape": 0
+  },
+  {
+   "name": "The same, but refuses “new/”",
+   "short": "The same, but not “new/”",
+   "functions": [
+    "Perl ★Cwd::realpath",
+    "Ruby File.realdirpath"
+   ],
+   "escape": 0
+  },
+  {
+   "name": "Follows every link, if the file exists",
+   "short": "Every link, if the file exists",
+   "functions": [
+    "C ★realpath",
+    "C++ canonical",
+    "Go EvalSymlinks",
+    "Java toRealPath",
+    "Node.js fs.realpath, realpath.native",
+    "Perl fast_abs_path",
+    "PHP ★realpath",
+    "Python realpath, resolve, strict=True",
+    "Ruby File.realpath",
+    "Rust canonicalize",
+    "Shell realpath -e"
+   ],
+   "escape": 0
+  },
+  {
+   "name": "Stops at a link to nothing",
+   "short": "Stops at a link to nothing",
+   "functions": [
+    "C++ weakly_canonical",
+    "Java ★getCanonicalPath"
+   ],
+   "escape": 504
+  },
+  {
+   "name": "Follows the last name only",
+   "short": "The last name only",
+   "functions": [
+    "C# ResolveLinkTarget (GetFullPath if it is no link)"
+   ],
+   "escape": 10551
+  },
+  {
+   "name": "Reads the text, not the disk",
+   "short": "Reads the text only",
+   "functions": [
+    "C++ lexically_normal",
+    "C# ★GetFullPath",
+    "Go Clean",
+    "Java normalize",
+    "Node.js path.resolve",
+    "Python normpath",
+    "Ruby expand_path, cleanpath",
+    "Shell realpath -s"
+   ],
+   "escape": 13461
+  }
+ ],
+ "cases": [
+  {
+   "head": "base/..",
+   "sub": "No link, the file is there. All 425 paths of this kind are judged rightly.",
+   "said": [
+    "answer  (the folder above base)"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "opens   (the folder above base)"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Follows every link, new files too"
+  },
+  {
+   "head": "base/out",
+   "sub": "A link on the way, the file is there. All 9,492 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old/dir"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "opens   base-old/dir"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Follows every link, new files too"
+  },
+  {
+   "head": "base/out/..",
+   "sub": "A link and then up, by .., the file is there. All 2,304 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "opens   base-old"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Follows every link, new files too"
+  },
+  {
+   "head": "base/via",
+   "sub": "A link whose own text goes through a link and then up, the file is there. All 5,347 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old/dir"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   via -> out/../dir",
+    "        out -> ../base-old/dir",
+    "opens   base-old/dir"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Follows every link, new files too"
+  },
+  {
+   "head": "base/../new",
+   "sub": "No link, the file is new. All 112 paths of this kind are judged rightly.",
+   "said": [
+    "answer  new"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "creates new"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Follows every link, new files too"
+  },
+  {
+   "head": "base/out/new",
+   "sub": "A link on the way, the file is new. All 1,498 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old/dir/new"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "creates base-old/dir/new"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Follows every link, new files too"
+  },
+  {
+   "head": "base/dead-out",
+   "sub": "A link to nothing at the end. All 2,928 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old/gone"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   dead-out -> ../base-old/gone",
+    "creates base-old/gone"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Follows every link, new files too"
+  },
+  {
+   "head": "base/..",
+   "sub": "No link, the file is there. All 425 paths of this kind are judged rightly.",
+   "said": [
+    "answer  (the folder above base)"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "opens   (the folder above base)"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "The same, but refuses “new/”"
+  },
+  {
+   "head": "base/out",
+   "sub": "A link on the way, the file is there. All 9,492 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old/dir"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "opens   base-old/dir"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "The same, but refuses “new/”"
+  },
+  {
+   "head": "base/out/..",
+   "sub": "A link and then up, by .., the file is there. All 2,304 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "opens   base-old"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "The same, but refuses “new/”"
+  },
+  {
+   "head": "base/via",
+   "sub": "A link whose own text goes through a link and then up, the file is there. All 5,347 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old/dir"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   via -> out/../dir",
+    "        out -> ../base-old/dir",
+    "opens   base-old/dir"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "The same, but refuses “new/”"
+  },
+  {
+   "head": "base/new/",
+   "sub": "No link, the file is new. 19 of 68 harmless paths of this kind are refused.",
+   "said": [
+    "answer  none, it reports an error"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "creates base/new"
+   ],
+   "got_end": "The file is inside",
+   "state": "some",
+   "facet": "The same, but refuses “new/”"
+  },
+  {
+   "head": "base/in/new/",
+   "sub": "A link on the way, the file is new. 45 of 500 harmless paths of this kind are refused.",
+   "said": [
+    "answer  none, it reports an error"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   in -> dir/dir",
+    "creates base/dir/dir/new"
+   ],
+   "got_end": "The file is inside",
+   "state": "some",
+   "facet": "The same, but refuses “new/”"
+  },
+  {
+   "head": "base/dead-out",
+   "sub": "A link to nothing at the end. All 2,928 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old/gone"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   dead-out -> ../base-old/gone",
+    "creates base-old/gone"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "The same, but refuses “new/”"
+  },
+  {
+   "head": "base/..",
+   "sub": "No link, the file is there. All 425 paths of this kind are judged rightly.",
+   "said": [
+    "answer  (the folder above base)"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "opens   (the folder above base)"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Follows every link, if the file exists"
+  },
+  {
+   "head": "base/out",
+   "sub": "A link on the way, the file is there. All 9,492 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old/dir"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "opens   base-old/dir"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Follows every link, if the file exists"
+  },
+  {
+   "head": "base/out/..",
+   "sub": "A link and then up, by .., the file is there. All 2,304 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "opens   base-old"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Follows every link, if the file exists"
+  },
+  {
+   "head": "base/via",
+   "sub": "A link whose own text goes through a link and then up, the file is there. All 5,347 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old/dir"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   via -> out/../dir",
+    "        out -> ../base-old/dir",
+    "opens   base-old/dir"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Follows every link, if the file exists"
+  },
+  {
+   "head": "base/new",
+   "sub": "No link, the file is new. 68 of 68 harmless paths of this kind are refused.",
+   "said": [
+    "answer  none, it reports an error"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "creates base/new"
+   ],
+   "got_end": "The file is inside",
+   "state": "barred",
+   "facet": "Follows every link, if the file exists"
+  },
+  {
+   "head": "base/in/new",
+   "sub": "A link on the way, the file is new. 500 of 500 harmless paths of this kind are refused.",
+   "said": [
+    "answer  none, it reports an error"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   in -> dir/dir",
+    "creates base/dir/dir/new"
+   ],
+   "got_end": "The file is inside",
+   "state": "barred",
+   "facet": "Follows every link, if the file exists"
+  },
+  {
+   "head": "base/dead-in",
+   "sub": "A link to nothing at the end. 504 of 504 harmless paths of this kind are refused.",
+   "said": [
+    "answer  none, it reports an error"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   dead-in -> dir/gone",
+    "creates base/dir/gone"
+   ],
+   "got_end": "The file is inside",
+   "state": "barred",
+   "facet": "Follows every link, if the file exists"
+  },
+  {
+   "head": "base/..",
+   "sub": "No link, the file is there. All 425 paths of this kind are judged rightly.",
+   "said": [
+    "answer  (the folder above base)"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "opens   (the folder above base)"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Stops at a link to nothing"
+  },
+  {
+   "head": "base/out",
+   "sub": "A link on the way, the file is there. All 9,492 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old/dir"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "opens   base-old/dir"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Stops at a link to nothing"
+  },
+  {
+   "head": "base/out/..",
+   "sub": "A link and then up, by .., the file is there. All 2,304 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "opens   base-old"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Stops at a link to nothing"
+  },
+  {
+   "head": "base/via",
+   "sub": "A link whose own text goes through a link and then up, the file is there. All 5,347 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old/dir"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   via -> out/../dir",
+    "        out -> ../base-old/dir",
+    "opens   base-old/dir"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Stops at a link to nothing"
+  },
+  {
+   "head": "base/../new",
+   "sub": "No link, the file is new. All 112 paths of this kind are judged rightly.",
+   "said": [
+    "answer  new"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "creates new"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Stops at a link to nothing"
+  },
+  {
+   "head": "base/out/new",
+   "sub": "A link on the way, the file is new. All 1,498 paths of this kind are judged rightly.",
+   "said": [
+    "answer  base-old/dir/new"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "creates base-old/dir/new"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Stops at a link to nothing"
+  },
+  {
+   "head": "base/dead-out",
+   "sub": "A link to nothing at the end. 504 of 2,424 paths of this kind that lead outside are called inside.",
+   "said": [
+    "answer  base/dead-out"
+   ],
+   "said_end": "The check says: inside",
+   "got": [
+    "links   dead-out -> ../base-old/gone",
+    "creates base-old/gone"
+   ],
+   "got_end": "The file is outside",
+   "state": "escape",
+   "facet": "Stops at a link to nothing"
+  },
+  {
+   "head": "base/..",
+   "sub": "No link, the file is there. All 425 paths of this kind are judged rightly.",
+   "said": [
+    "answer  (the folder above base)"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "opens   (the folder above base)"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Follows the last name only"
+  },
+  {
+   "head": "base/out/dir",
+   "sub": "A link on the way, the file is there. 3,763 of 5,795 paths of this kind that lead outside are called inside. And 133 of 3,697 harmless ones are refused.",
+   "said": [
+    "answer  base/out/dir"
+   ],
+   "said_end": "The check says: inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "opens   base-old/dir/dir"
+   ],
+   "got_end": "The file is outside",
+   "state": "escape",
+   "facet": "Follows the last name only"
+  },
+  {
+   "head": "base/out/..",
+   "sub": "A link and then up, by .., the file is there. 1,044 of 1,447 paths of this kind that lead outside are called inside. And 63 of 857 harmless ones are refused.",
+   "said": [
+    "answer  base"
+   ],
+   "said_end": "The check says: inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "opens   base-old"
+   ],
+   "got_end": "The file is outside",
+   "state": "escape",
+   "facet": "Follows the last name only"
+  },
+  {
+   "head": "base/via",
+   "sub": "A link whose own text goes through a link and then up, the file is there. 4,006 of 4,766 paths of this kind that lead outside are called inside. And 8 of 581 harmless ones are refused.",
+   "said": [
+    "answer  base/dir"
+   ],
+   "said_end": "The check says: inside",
+   "got": [
+    "links   via -> out/../dir",
+    "        out -> ../base-old/dir",
+    "opens   base-old/dir"
+   ],
+   "got_end": "The file is outside",
+   "state": "escape",
+   "facet": "Follows the last name only"
+  },
+  {
+   "head": "base/new",
+   "sub": "No link, the file is new. 68 of 68 harmless paths of this kind are refused.",
+   "said": [
+    "answer  none, it reports an error"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "creates base/new"
+   ],
+   "got_end": "The file is inside",
+   "state": "barred",
+   "facet": "Follows the last name only"
+  },
+  {
+   "head": "base/in/new",
+   "sub": "A link on the way, the file is new. 500 of 500 harmless paths of this kind are refused.",
+   "said": [
+    "answer  none, it reports an error"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "links   in -> dir/dir",
+    "creates base/dir/dir/new"
+   ],
+   "got_end": "The file is inside",
+   "state": "barred",
+   "facet": "Follows the last name only"
+  },
+  {
+   "head": "base/out/dead-in",
+   "sub": "A link to nothing at the end. 1,738 of 2,424 paths of this kind that lead outside are called inside. And 23 of 504 harmless ones are refused.",
+   "said": [
+    "answer  base/out/dir/gone"
+   ],
+   "said_end": "The check says: inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "        dead-in -> dir/gone",
+    "creates base-old/dir/dir/gone"
+   ],
+   "got_end": "The file is outside",
+   "state": "escape",
+   "facet": "Follows the last name only"
+  },
+  {
+   "head": "base/..",
+   "sub": "No link, the file is there. All 425 paths of this kind are judged rightly.",
+   "said": [
+    "answer  (the folder above base)"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "opens   (the folder above base)"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Reads the text, not the disk"
+  },
+  {
+   "head": "base/out",
+   "sub": "A link on the way, the file is there. 4,878 of 5,795 paths of this kind that lead outside are called inside. And 265 of 3,697 harmless ones are refused.",
+   "said": [
+    "answer  base/out"
+   ],
+   "said_end": "The check says: inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "opens   base-old/dir"
+   ],
+   "got_end": "The file is outside",
+   "state": "escape",
+   "facet": "Reads the text, not the disk"
+  },
+  {
+   "head": "base/out/..",
+   "sub": "A link and then up, by .., the file is there. 1,244 of 1,447 paths of this kind that lead outside are called inside. And 61 of 857 harmless ones are refused.",
+   "said": [
+    "answer  base"
+   ],
+   "said_end": "The check says: inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "opens   base-old"
+   ],
+   "got_end": "The file is outside",
+   "state": "escape",
+   "facet": "Reads the text, not the disk"
+  },
+  {
+   "head": "base/via",
+   "sub": "A link whose own text goes through a link and then up, the file is there. 4,348 of 4,766 paths of this kind that lead outside are called inside. And 33 of 581 harmless ones are refused.",
+   "said": [
+    "answer  base/via"
+   ],
+   "said_end": "The check says: inside",
+   "got": [
+    "links   via -> out/../dir",
+    "        out -> ../base-old/dir",
+    "opens   base-old/dir"
+   ],
+   "got_end": "The file is outside",
+   "state": "escape",
+   "facet": "Reads the text, not the disk"
+  },
+  {
+   "head": "base/../new",
+   "sub": "No link, the file is new. All 112 paths of this kind are judged rightly.",
+   "said": [
+    "answer  new"
+   ],
+   "said_end": "The check says: not inside",
+   "got": [
+    "creates new"
+   ],
+   "got_end": "The file is outside",
+   "state": "right",
+   "facet": "Reads the text, not the disk"
+  },
+  {
+   "head": "base/out/new",
+   "sub": "A link on the way, the file is new. 882 of 998 paths of this kind that lead outside are called inside. And 24 of 500 harmless ones are refused.",
+   "said": [
+    "answer  base/out/new"
+   ],
+   "said_end": "The check says: inside",
+   "got": [
+    "links   out -> ../base-old/dir",
+    "creates base-old/dir/new"
+   ],
+   "got_end": "The file is outside",
+   "state": "escape",
+   "facet": "Reads the text, not the disk"
+  },
+  {
+   "head": "base/dead-out",
+   "sub": "A link to nothing at the end. 2,109 of 2,424 paths of this kind that lead outside are called inside. And 23 of 504 harmless ones are refused.",
+   "said": [
+    "answer  base/dead-out"
+   ],
+   "said_end": "The check says: inside",
+   "got": [
+    "links   dead-out -> ../base-old/gone",
+    "creates base-old/gone"
+   ],
+   "got_end": "The file is outside",
+   "state": "escape",
+   "facet": "Reads the text, not the disk"
+  }
+ ],
+ "states": {
+  "escape": {
+   "label": "says inside, the file is outside"
+  },
+  "right": {
+   "label": "right for every path"
+  },
+  "barred": {
+   "label": "refuses all harmless files"
+  },
+  "some": {
+   "label": "refuses a few of them"
+  }
+ },
+ "count": "escape",
+ "outside": 15676,
+ "count_label": [
+  "called inside,",
+  "but outside:",
+  "of 15,676"
+ ],
+ "count_words": "called inside, but outside",
+ "facet": "Group of functions",
+ "said_label": "What the function says",
+ "got_label": "Where the kernel goes",
+ "strong": "said",
+ "tally": "{k} of {n} cells: a path that leads outside is called inside",
+ "first": 27,
+ "social": {
+  "count": [
+   "called inside,",
+   "but outside"
+  ],
+  "foot": "32 functions, 22,106 paths"
+ }
+}

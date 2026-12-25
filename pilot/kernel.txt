@@ -1,0 +1,20 @@
+there	/w/3/2/1/base/dir/file	open
+there	/w/3/2/1/base/file	open
+there	/w/3/2/1/base/dir/dir/file	open
+there	/w/3/2/1/base/dir/file	open
+there	/w/3/2/1/base/dir/dir	open
+there	/w/3/2/1/base/file	open
+there	/w/3/2/1/base-old/dir/file	open
+there	/w/3/2/1/base-old/file	open
+there	/w/3/2/1/file	open
+there	/w/3/2/dir	open
+there	/w/3/2/1/base/dir/file	open
+there	/w/3/2/1/base-old/dir/file	open
+new	/w/3/2/1/base-old/dir/new	open
+new	/w/3/2/1/base/new	open
+nowhere	ENOENT	
+new	/w/3/2/1/base/dir/gone	open
+new	/w/3/2/1/base-old/gone	open
+nowhere	ELOOP	
+nowhere	ENOTDIR	
+there	/w/3/2/1/base/dir	open

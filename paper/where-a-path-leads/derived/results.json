@@ -1,0 +1,1004 @@
+{
+ "values": {
+  "answers.most": {
+   "v": 5,
+   "dp": 0,
+   "unit": "",
+   "says": "different answers to one path, a refusal counted as one"
+  },
+  "approved.cpp": {
+   "v": 476,
+   "dp": 0,
+   "unit": "",
+   "says": "weakly_canonical: paths that the kernel refuses, called inside, whose answer when opened leads outside"
+  },
+  "approved.java": {
+   "v": 801,
+   "dp": 0,
+   "unit": "",
+   "says": "File.getCanonicalPath: paths that the kernel refuses, called inside, whose answer when opened leads outside"
+  },
+  "cwe.held": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "of these, functions with which no outside path was called inside"
+  },
+  "cwe.n": {
+   "v": 5,
+   "dp": 0,
+   "unit": "",
+   "says": "functions that CWE-22 names; abs_path of Perl is the same function as realpath"
+  },
+  "cwe.others": {
+   "v": 27,
+   "dp": 0,
+   "unit": "",
+   "says": "functions under test that CWE-22 does not name"
+  },
+  "door.beneath.left": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "RESOLVE_BENEATH: paths at which something outside was opened"
+  },
+  "door.beneath.refused": {
+   "v": 4020,
+   "dp": 0,
+   "unit": "",
+   "says": "RESOLVE_BENEATH: harmless paths refused",
+   "k": 4020,
+   "n": 6366
+  },
+  "door.inroot.left": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "RESOLVE_IN_ROOT: paths at which something outside was opened"
+  },
+  "door.inroot.refused": {
+   "v": 4020,
+   "dp": 0,
+   "unit": "",
+   "says": "RESOLVE_IN_ROOT: harmless paths refused",
+   "k": 4020,
+   "n": 6366
+  },
+  "door.leave.opened": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "harmless paths with such a step or link that they opened"
+  },
+  "door.root.left": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "os.Root: paths at which something outside was opened"
+  },
+  "door.root.refused": {
+   "v": 4020,
+   "dp": 0,
+   "unit": "",
+   "says": "os.Root: harmless paths refused",
+   "k": 4020,
+   "n": 6366
+  },
+  "door.stay.refused": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "harmless paths without a step outside and without an absolute link that os.Root or RESOLVE_BENEATH refused"
+  },
+  "escape.share.text": {
+   "v": 0.8587011993,
+   "dp": 0,
+   "unit": "pct",
+   "says": "share of the paths out of the folder that the check calls inside, functions that read the text"
+  },
+  "g.all.alias": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, new files too: name:alias",
+   "k": 0,
+   "n": 22106
+  },
+  "g.all.barred": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, new files too: check:barred",
+   "k": 0,
+   "n": 6430
+  },
+  "g.all.escape": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, new files too: check:escape",
+   "k": 0,
+   "n": 15676
+  },
+  "g.all.n": {
+   "v": 5,
+   "dp": 0,
+   "unit": "",
+   "says": "functions in the group: Follows every link, new files too"
+  },
+  "g.all.opened": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, new files too: paths that lead somewhere, called inside, whose answer when opened leads outside"
+  },
+  "g.all.other": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, new files too: name:other",
+   "k": 0,
+   "n": 22106
+  },
+  "g.all.refused": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, new files too: name:refused",
+   "k": 0,
+   "n": 22106
+  },
+  "g.all.same": {
+   "v": 22106,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, new files too: name:same",
+   "k": 22106,
+   "n": 22106
+  },
+  "g.exists.alias": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, if the file exists: name:alias",
+   "k": 0,
+   "n": 22106
+  },
+  "g.exists.barred": {
+   "v": 1072,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, if the file exists: check:barred",
+   "k": 1072,
+   "n": 6430
+  },
+  "g.exists.escape": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, if the file exists: check:escape",
+   "k": 0,
+   "n": 15676
+  },
+  "g.exists.n": {
+   "v": 13,
+   "dp": 0,
+   "unit": "",
+   "says": "functions in the group: Follows every link, if the file exists"
+  },
+  "g.exists.opened": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, if the file exists: paths that lead somewhere, called inside, whose answer when opened leads outside"
+  },
+  "g.exists.other": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, if the file exists: name:other",
+   "k": 0,
+   "n": 22106
+  },
+  "g.exists.refused": {
+   "v": 4538,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, if the file exists: name:refused",
+   "k": 4538,
+   "n": 22106
+  },
+  "g.exists.same": {
+   "v": 17568,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows every link, if the file exists: name:same",
+   "k": 17568,
+   "n": 22106
+  },
+  "g.last.alias": {
+   "v": 9773,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows the last name only: name:alias",
+   "k": 9773,
+   "n": 22106
+  },
+  "g.last.barred": {
+   "v": 795,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows the last name only: check:barred",
+   "k": 795,
+   "n": 6430
+  },
+  "g.last.escape": {
+   "v": 10551,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows the last name only: check:escape",
+   "k": 10551,
+   "n": 15676
+  },
+  "g.last.n": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "functions in the group: Follows the last name only"
+  },
+  "g.last.opened": {
+   "v": 8200,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows the last name only: paths that lead somewhere, called inside, whose answer when opened leads outside"
+  },
+  "g.last.other": {
+   "v": 6494,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows the last name only: name:other",
+   "k": 6494,
+   "n": 22106
+  },
+  "g.last.refused": {
+   "v": 1610,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows the last name only: name:refused",
+   "k": 1610,
+   "n": 22106
+  },
+  "g.last.same": {
+   "v": 4229,
+   "dp": 0,
+   "unit": "",
+   "says": "Follows the last name only: name:same",
+   "k": 4229,
+   "n": 22106
+  },
+  "g.nothing.alias": {
+   "v": 2928,
+   "dp": 0,
+   "unit": "",
+   "says": "Stops at a link to nothing: name:alias",
+   "k": 2928,
+   "n": 22106
+  },
+  "g.nothing.barred": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Stops at a link to nothing: check:barred",
+   "k": 0,
+   "n": 6430
+  },
+  "g.nothing.escape": {
+   "v": 504,
+   "dp": 0,
+   "unit": "",
+   "says": "Stops at a link to nothing: check:escape",
+   "k": 504,
+   "n": 15676
+  },
+  "g.nothing.n": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "functions in the group: Stops at a link to nothing"
+  },
+  "g.nothing.opened": {
+   "v": 504,
+   "dp": 0,
+   "unit": "",
+   "says": "Stops at a link to nothing: paths that lead somewhere, called inside, whose answer when opened leads outside"
+  },
+  "g.nothing.other": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Stops at a link to nothing: name:other",
+   "k": 0,
+   "n": 22106
+  },
+  "g.nothing.refused": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Stops at a link to nothing: name:refused",
+   "k": 0,
+   "n": 22106
+  },
+  "g.nothing.same": {
+   "v": 19178,
+   "dp": 0,
+   "unit": "",
+   "says": "Stops at a link to nothing: name:same",
+   "k": 19178,
+   "n": 22106
+  },
+  "g.slash.alias": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "The same, but refuses “new/”: name:alias",
+   "k": 0,
+   "n": 22106
+  },
+  "g.slash.barred": {
+   "v": 64,
+   "dp": 0,
+   "unit": "",
+   "says": "The same, but refuses “new/”: check:barred",
+   "k": 64,
+   "n": 6430
+  },
+  "g.slash.escape": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "The same, but refuses “new/”: check:escape",
+   "k": 0,
+   "n": 15676
+  },
+  "g.slash.n": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "functions in the group: The same, but refuses “new/”"
+  },
+  "g.slash.opened": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "The same, but refuses “new/”: paths that lead somewhere, called inside, whose answer when opened leads outside"
+  },
+  "g.slash.other": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "The same, but refuses “new/”: name:other",
+   "k": 0,
+   "n": 22106
+  },
+  "g.slash.refused": {
+   "v": 146,
+   "dp": 0,
+   "unit": "",
+   "says": "The same, but refuses “new/”: name:refused",
+   "k": 146,
+   "n": 22106
+  },
+  "g.slash.same": {
+   "v": 21960,
+   "dp": 0,
+   "unit": "",
+   "says": "The same, but refuses “new/”: name:same",
+   "k": 21960,
+   "n": 22106
+  },
+  "g.text.alias": {
+   "v": 19113,
+   "dp": 0,
+   "unit": "",
+   "says": "Reads the text, not the disk: name:alias",
+   "k": 19113,
+   "n": 22106
+  },
+  "g.text.barred": {
+   "v": 406,
+   "dp": 0,
+   "unit": "",
+   "says": "Reads the text, not the disk: check:barred",
+   "k": 406,
+   "n": 6430
+  },
+  "g.text.escape": {
+   "v": 13461,
+   "dp": 0,
+   "unit": "",
+   "says": "Reads the text, not the disk: check:escape",
+   "k": 13461,
+   "n": 15676
+  },
+  "g.text.n": {
+   "v": 9,
+   "dp": 0,
+   "unit": "",
+   "says": "functions in the group: Reads the text, not the disk"
+  },
+  "g.text.opened": {
+   "v": 12777,
+   "dp": 0,
+   "unit": "",
+   "says": "Reads the text, not the disk: paths that lead somewhere, called inside, whose answer when opened leads outside"
+  },
+  "g.text.other": {
+   "v": 2336,
+   "dp": 0,
+   "unit": "",
+   "says": "Reads the text, not the disk: name:other",
+   "k": 2336,
+   "n": 22106
+  },
+  "g.text.refused": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "Reads the text, not the disk: name:refused",
+   "k": 0,
+   "n": 22106
+  },
+  "g.text.same": {
+   "v": 657,
+   "dp": 0,
+   "unit": "",
+   "says": "Reads the text, not the disk: name:same",
+   "k": 657,
+   "n": 22106
+  },
+  "groups.exact": {
+   "v": 9,
+   "dp": 0,
+   "unit": "",
+   "says": "groups if an answer with a final slash counts as another answer"
+  },
+  "groups.wrong": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "groups with at least one path that leads outside and is called inside"
+  },
+  "hard.n": {
+   "v": 26,
+   "dp": 0,
+   "unit": "",
+   "says": "cases made by hand for Table 1 and the recipes"
+  },
+  "java.new.right": {
+   "v": 1464,
+   "dp": 0,
+   "unit": "",
+   "says": "of these, paths for which getCanonicalPath names the kernel's place",
+   "k": 1464,
+   "n": 4392
+  },
+  "lang.new.none": {
+   "v": 8,
+   "dp": 0,
+   "unit": "",
+   "says": "languages without a tested function that names the kernel's place for every new file",
+   "k": 8,
+   "n": 11
+  },
+  "n.entries": {
+   "v": 661,
+   "dp": 0,
+   "unit": "",
+   "says": "files, folders and links on the generated tree, its top included"
+  },
+  "n.functions": {
+   "v": 32,
+   "dp": 0,
+   "unit": "",
+   "says": "functions under test"
+  },
+  "n.groups": {
+   "v": 6,
+   "dp": 0,
+   "unit": "",
+   "says": "groups of functions that gave the same answer to every path that leads somewhere"
+  },
+  "n.in": {
+   "v": 6430,
+   "dp": 0,
+   "unit": "",
+   "says": "paths that lead into the folder"
+  },
+  "n.languages": {
+   "v": 11,
+   "dp": 0,
+   "unit": "",
+   "says": "languages, the shell not counted"
+  },
+  "n.leads": {
+   "v": 22106,
+   "dp": 0,
+   "unit": "",
+   "says": "paths that the kernel opens or at which it creates a file or folder"
+  },
+  "n.length": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "words in the longest path"
+  },
+  "n.mkdir": {
+   "v": 146,
+   "dp": 0,
+   "unit": "",
+   "says": "paths at which only a folder can be made"
+  },
+  "n.new": {
+   "v": 4538,
+   "dp": 0,
+   "unit": "",
+   "says": "paths at which something can be created"
+  },
+  "n.new.files": {
+   "v": 4392,
+   "dp": 0,
+   "unit": "",
+   "says": "paths at which a new file can be made"
+  },
+  "n.new.in": {
+   "v": 1072,
+   "dp": 0,
+   "unit": "",
+   "says": "paths to a new file or folder inside the folder"
+  },
+  "n.nowhere": {
+   "v": 47798,
+   "dp": 0,
+   "unit": "",
+   "says": "paths that the kernel neither opens nor creates"
+  },
+  "n.out": {
+   "v": 15676,
+   "dp": 0,
+   "unit": "",
+   "says": "paths that lead out of the folder"
+  },
+  "n.paths": {
+   "v": 69904,
+   "dp": 0,
+   "unit": "",
+   "says": "paths, all sequences of one to four words of the grammar"
+  },
+  "n.there": {
+   "v": 17568,
+   "dp": 0,
+   "unit": "",
+   "says": "paths that lead to something that exists"
+  },
+  "n.words": {
+   "v": 16,
+   "dp": 0,
+   "unit": "",
+   "says": "words of the grammar"
+  },
+  "never": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "answers that never came"
+  },
+  "node24.escape": {
+   "v": 2674,
+   "dp": 0,
+   "unit": "",
+   "says": "escapes with fs.realpathSync of Node.js 24",
+   "k": 2674,
+   "n": 15676
+  },
+  "node24.native": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "the same two counts together for fs.realpathSync.native of Node.js 24"
+  },
+  "node24.other": {
+   "v": 5188,
+   "dp": 0,
+   "unit": "",
+   "says": "paths to something that exists for which fs.realpathSync of Node.js 24 names another place",
+   "k": 5188,
+   "n": 17568
+  },
+  "nothing.elsewhere": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "escapes of weakly_canonical and getCanonicalPath at any other kind of path"
+  },
+  "nothing.n": {
+   "v": 2928,
+   "dp": 0,
+   "unit": "",
+   "says": "paths that end at a link to nothing"
+  },
+  "one.wrong": {
+   "v": 11,
+   "dp": 0,
+   "unit": "",
+   "says": "functions that name a place inside for the link base/dead-out"
+  },
+  "p.held": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "predictions that held in the frozen program",
+   "k": 4,
+   "n": 4
+  },
+  "p1.n": {
+   "v": 22,
+   "dp": 0,
+   "unit": "",
+   "says": "functions that follow all links by the plan's list"
+  },
+  "p2.n": {
+   "v": 12,
+   "dp": 0,
+   "unit": "",
+   "says": "functions that demand that the file exists by the plan's list"
+  },
+  "p2.perl": {
+   "v": 1008,
+   "dp": 0,
+   "unit": "",
+   "says": "harmless new paths that Cwd::realpath lets through"
+  },
+  "prefix": {
+   "v": 13584,
+   "dp": 0,
+   "unit": "",
+   "says": "paths out of the folder that a comparison of letters would call inside, with a function that is always right",
+   "k": 13584,
+   "n": 15676
+  },
+  "rec.bad": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "escapes, other places and refused files that exist, all recipes together"
+  },
+  "rec.barred": {
+   "v": 568,
+   "dp": 0,
+   "unit": "",
+   "says": "harmless new paths that the recipe refuses, at most",
+   "k": 568,
+   "n": 1072
+  },
+  "rec.dead": {
+   "v": 504,
+   "dp": 0,
+   "unit": "",
+   "says": "of these, links to nothing"
+  },
+  "rec.least": {
+   "v": 568,
+   "dp": 0,
+   "unit": "",
+   "says": "the same, at least"
+  },
+  "rec.n": {
+   "v": 8,
+   "dp": 0,
+   "unit": "",
+   "says": "languages in which the recipe was tried"
+  },
+  "same.all": {
+   "v": 532,
+   "dp": 0,
+   "unit": "",
+   "says": "paths that lead somewhere and to which all functions gave the same answer",
+   "k": 532,
+   "n": 22106
+  },
+  "text.moved": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "answers of the functions that read the text which changed when the tree was not there"
+  },
+  "text.said": {
+   "v": 6,
+   "dp": 0,
+   "unit": "",
+   "says": "functions that read the text whose documentation says so",
+   "k": 6,
+   "n": 9
+  },
+  "text.silent": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "functions that read the text whose documentation says nothing about links"
+  },
+  "tile.all.link": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.all.linkup": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.all.names": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.all.new": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.all.newlink": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.all.nothing": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.all.via": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.exists.link": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.exists.linkup": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.exists.names": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.exists.new": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.exists.newlink": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.exists.nothing": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.exists.via": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.last.link": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.last.linkup": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.last.names": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.last.new": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.last.newlink": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.last.nothing": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.last.via": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.nothing.link": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.nothing.linkup": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.nothing.names": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.nothing.new": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.nothing.newlink": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.nothing.nothing": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.nothing.via": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.slash.link": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.slash.linkup": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.slash.names": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.slash.new": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.slash.newlink": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.slash.nothing": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.slash.via": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.text.link": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.text.linkup": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.text.names": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.text.new": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.text.newlink": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.text.nothing": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tile.text.via": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "state of a tile: 0 right, 1 refuses some, 2 refuses all harmless, 3 calls an outside path inside"
+  },
+  "tiles.short": {
+   "v": 6,
+   "dp": 0,
+   "unit": "",
+   "says": "tiles, by function and kind, that look otherwise when only paths of up to three words count",
+   "k": 6,
+   "n": 448
+  },
+  "tiles.short.elsewhere": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "functions other than Cwd::realpath and File.realdirpath among those tiles"
+  },
+  "weakly.up": {
+   "v": 8171,
+   "dp": 0,
+   "unit": "",
+   "says": "paths with a link followed by .., in the path or in a link, for which weakly_canonical gave the kernel's place",
+   "k": 8171,
+   "n": 8171
+  }
+ }
+}

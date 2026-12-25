@@ -1,0 +1,8 @@
+kind = "field"
+print = "page"
+data = "derived/field.json"
+title = "Of the five functions that the CWE list advises, three never call an outside file inside, and two do"
+holds = "cwe.n.v == 5 and cwe.held.v == 3 and n.groups.v == 6 and groups.wrong.v == 3 and g.all.escape.v == 0 and g.slash.escape.v == 0 and g.exists.escape.v == 0 and g.nothing.escape.v > 0 and g.last.escape.v > 0 and g.text.escape.v > 0"
+subtitle = "The usual check: ask a function where the path leads, then see whether the answer lies in the folder"
+note = "Pale box: the folder. Dot: the start. Arrow: a symbolic link. Up: “..”, one folder up. Square: the file, dotted if it does not exist yet. Harmless: it is inside."
+alt = "A field of cells: six groups of functions down, seven kinds of path across. Functions that read only the text call {{g.text.escape}} of {{n.out}} outside paths inside, ResolveLinkTarget {{g.last.escape}}, and getCanonicalPath and weakly_canonical {{g.nothing.escape}}, all at links to nothing. The group of realpath in C is never wrong that way and refuses every new file. Python's realpath and the shell's realpath are right for every path."

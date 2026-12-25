@@ -1,0 +1,51 @@
+{
+ "stamp": "",
+ "unit": "One recorded path. The file does not exist yet; the last line shows where the kernel created it.",
+ "asked": "Where does this path lead?",
+ "path": "base/dead-out",
+ "link": "a link: -> ../base-old/gone",
+ "in_name": "base",
+ "in_says": "stay in here",
+ "out_name": "base-old",
+ "out_says": "outside",
+ "rows": [
+  {
+   "name": "Reads the text",
+   "who": "Go Clean, Node.js path.resolve, C# GetFullPath and others",
+   "says": [
+    "dead-out"
+   ],
+   "ends": "in"
+  },
+  {
+   "name": "Looks at the disk",
+   "who": "Java getCanonicalPath, C++ weakly_canonical",
+   "says": [
+    "dead-out"
+   ],
+   "ends": "in"
+  },
+  {
+   "name": "Refuses",
+   "who": "C realpath, Rust canonicalize, Go EvalSymlinks and others",
+   "says": [],
+   "ends": "stop"
+  },
+  {
+   "name": "Follows the link",
+   "who": "Python realpath, shell realpath and others",
+   "says": [
+    "gone"
+   ],
+   "ends": "out"
+  },
+  {
+   "name": "The kernel",
+   "who": "creates the file here",
+   "says": [
+    "gone"
+   ],
+   "ends": "file"
+  }
+ ]
+}

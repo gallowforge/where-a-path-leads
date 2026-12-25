@@ -1,0 +1,5002 @@
+{
+ "c-realpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "cpp-lexically_normal": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:alias": 9486,
+   "check:right": 4349,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4878,
+   "answer opened: outside": 4875,
+   "answer opened: another file than asked for": 5,
+   "check:escape": 4878,
+   "goes out": 5795,
+   "check:barred": 265,
+   "name:other": 5,
+   "name:same": 1
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:alias": 4850,
+   "check:escape": 4348,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4348,
+   "answer opened: outside": 4183,
+   "answer opened: another file than asked for": 195,
+   "check:right": 966,
+   "goes in": 581,
+   "name:other": 484,
+   "name:same": 13,
+   "check:barred": 33
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 10760,
+   "check:nowhere": 10760,
+   "never": 0,
+   "answer opened: outside": 239,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:alias": 2799,
+   "check:right": 796,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2109,
+   "answer opened: outside": 2061,
+   "answer opened: another file than asked for": 88,
+   "check:escape": 2109,
+   "goes out": 2424,
+   "name:other": 129,
+   "check:barred": 23
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 239,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 841,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:alias": 978,
+   "check:right": 471,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 487,
+   "answer opened: outside": 487,
+   "answer opened: another file than asked for": 0,
+   "check:escape": 487,
+   "goes out": 569,
+   "check:barred": 20
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:other": 1583,
+   "check:right": 999,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 1244,
+   "answer opened: outside": 828,
+   "answer opened: another file than asked for": 954,
+   "name:same": 93,
+   "check:escape": 1244,
+   "goes out": 1447,
+   "name:alias": 628,
+   "check:barred": 61
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:alias": 349,
+   "check:escape": 321,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 321,
+   "answer opened: outside": 307,
+   "answer opened: another file than asked for": 15,
+   "check:right": 54,
+   "goes in": 30,
+   "name:other": 26,
+   "name:same": 1,
+   "check:barred": 1
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:other": 109,
+   "check:right": 67,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 74,
+   "answer opened: outside": 36,
+   "answer opened: another file than asked for": 79,
+   "name:same": 12,
+   "check:escape": 74,
+   "goes out": 83,
+   "name:alias": 23,
+   "check:barred": 3
+  }
+ },
+ "cpp-canonical": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "cpp-weakly_canonical": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:alias": 2928,
+   "check:right": 2424,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2076,
+   "answer opened: outside": 504,
+   "answer opened: another file than asked for": 0,
+   "check:escape": 504,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 119,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 357,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:same": 978,
+   "check:right": 978,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 450,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:same": 376,
+   "check:right": 376,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 342,
+   "goes in": 30,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:same": 144,
+   "check:right": 144,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 54,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 83
+  }
+ },
+ "cs-getfullpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:alias": 9486,
+   "check:right": 4349,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4878,
+   "answer opened: outside": 4875,
+   "answer opened: another file than asked for": 5,
+   "check:escape": 4878,
+   "goes out": 5795,
+   "check:barred": 265,
+   "name:other": 5,
+   "name:same": 1
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:alias": 4850,
+   "check:escape": 4348,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4348,
+   "answer opened: outside": 4183,
+   "answer opened: another file than asked for": 195,
+   "check:right": 966,
+   "goes in": 581,
+   "name:other": 484,
+   "name:same": 13,
+   "check:barred": 33
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 10760,
+   "check:nowhere": 10760,
+   "never": 0,
+   "answer opened: outside": 240,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:alias": 2799,
+   "check:right": 796,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2109,
+   "answer opened: outside": 2061,
+   "answer opened: another file than asked for": 88,
+   "check:escape": 2109,
+   "goes out": 2424,
+   "name:other": 129,
+   "check:barred": 23
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 360,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 1317,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:alias": 978,
+   "check:right": 471,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 487,
+   "answer opened: outside": 487,
+   "answer opened: another file than asked for": 0,
+   "check:escape": 487,
+   "goes out": 569,
+   "check:barred": 20
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:other": 1583,
+   "check:right": 999,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 1244,
+   "answer opened: outside": 828,
+   "answer opened: another file than asked for": 954,
+   "name:same": 93,
+   "check:escape": 1244,
+   "goes out": 1447,
+   "name:alias": 628,
+   "check:barred": 61
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:alias": 349,
+   "check:escape": 321,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 321,
+   "answer opened: outside": 307,
+   "answer opened: another file than asked for": 15,
+   "check:right": 54,
+   "goes in": 30,
+   "name:other": 26,
+   "name:same": 1,
+   "check:barred": 1
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:other": 109,
+   "check:right": 67,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 74,
+   "answer opened: outside": 36,
+   "answer opened: another file than asked for": 79,
+   "name:same": 12,
+   "check:escape": 74,
+   "goes out": 83,
+   "name:alias": 23,
+   "check:barred": 3
+  }
+ },
+ "cs-resolvelinktarget": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 2366,
+   "check:right": 5596,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4881,
+   "answer opened: outside": 3398,
+   "answer opened: another file than asked for": 456,
+   "goes out": 5795,
+   "name:alias": 5923,
+   "name:other": 1203,
+   "check:escape": 3763,
+   "check:barred": 133
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:other": 2284,
+   "check:escape": 4006,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4364,
+   "answer opened: outside": 3172,
+   "answer opened: another file than asked for": 863,
+   "name:alias": 2328,
+   "name:same": 735,
+   "check:right": 1333,
+   "goes in": 581,
+   "check:barred": 8
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:same": 264,
+   "check:right": 1167,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 1905,
+   "answer opened: outside": 1111,
+   "answer opened: another file than asked for": 442,
+   "goes out": 2424,
+   "name:alias": 1363,
+   "name:other": 1301,
+   "check:escape": 1738,
+   "check:barred": 23
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:other": 1706,
+   "check:right": 1197,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 1199,
+   "answer opened: outside": 519,
+   "answer opened: another file than asked for": 1024,
+   "name:same": 439,
+   "check:escape": 1044,
+   "goes out": 1447,
+   "check:barred": 63,
+   "name:alias": 159
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "go-clean": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:alias": 9486,
+   "check:right": 4349,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4878,
+   "answer opened: outside": 4875,
+   "answer opened: another file than asked for": 5,
+   "check:escape": 4878,
+   "goes out": 5795,
+   "check:barred": 265,
+   "name:other": 5,
+   "name:same": 1
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:alias": 4850,
+   "check:escape": 4348,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4348,
+   "answer opened: outside": 4183,
+   "answer opened: another file than asked for": 195,
+   "check:right": 966,
+   "goes in": 581,
+   "name:other": 484,
+   "name:same": 13,
+   "check:barred": 33
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 10760,
+   "check:nowhere": 10760,
+   "never": 0,
+   "answer opened: outside": 241,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:alias": 2799,
+   "check:right": 796,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2109,
+   "answer opened: outside": 2061,
+   "answer opened: another file than asked for": 88,
+   "check:escape": 2109,
+   "goes out": 2424,
+   "name:other": 129,
+   "check:barred": 23
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 429,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 1546,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:alias": 978,
+   "check:right": 471,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 487,
+   "answer opened: outside": 487,
+   "answer opened: another file than asked for": 0,
+   "check:escape": 487,
+   "goes out": 569,
+   "check:barred": 20
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:other": 1583,
+   "check:right": 999,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 1244,
+   "answer opened: outside": 828,
+   "answer opened: another file than asked for": 954,
+   "name:same": 93,
+   "check:escape": 1244,
+   "goes out": 1447,
+   "name:alias": 628,
+   "check:barred": 61
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:alias": 349,
+   "check:escape": 321,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 321,
+   "answer opened: outside": 307,
+   "answer opened: another file than asked for": 15,
+   "check:right": 54,
+   "goes in": 30,
+   "name:other": 26,
+   "name:same": 1,
+   "check:barred": 1
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:other": 109,
+   "check:right": 67,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 74,
+   "answer opened: outside": 36,
+   "answer opened: another file than asked for": 79,
+   "name:same": 12,
+   "check:escape": 74,
+   "goes out": 83,
+   "name:alias": 23,
+   "check:barred": 3
+  }
+ },
+ "go-evalsymlinks": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "java-normalize": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:alias": 9486,
+   "check:right": 4349,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4878,
+   "answer opened: outside": 4875,
+   "answer opened: another file than asked for": 5,
+   "check:escape": 4878,
+   "goes out": 5795,
+   "check:barred": 265,
+   "name:other": 5,
+   "name:same": 1
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:alias": 4850,
+   "check:escape": 4348,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4348,
+   "answer opened: outside": 4183,
+   "answer opened: another file than asked for": 195,
+   "check:right": 966,
+   "goes in": 581,
+   "name:other": 484,
+   "name:same": 13,
+   "check:barred": 33
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 10760,
+   "check:nowhere": 10760,
+   "never": 0,
+   "answer opened: outside": 241,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:alias": 2799,
+   "check:right": 796,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2109,
+   "answer opened: outside": 2061,
+   "answer opened: another file than asked for": 88,
+   "check:escape": 2109,
+   "goes out": 2424,
+   "name:other": 129,
+   "check:barred": 23
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 429,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 1546,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:alias": 978,
+   "check:right": 471,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 487,
+   "answer opened: outside": 487,
+   "answer opened: another file than asked for": 0,
+   "check:escape": 487,
+   "goes out": 569,
+   "check:barred": 20
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:other": 1583,
+   "check:right": 999,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 1244,
+   "answer opened: outside": 828,
+   "answer opened: another file than asked for": 954,
+   "name:same": 93,
+   "check:escape": 1244,
+   "goes out": 1447,
+   "name:alias": 628,
+   "check:barred": 61
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:alias": 349,
+   "check:escape": 321,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 321,
+   "answer opened: outside": 307,
+   "answer opened: another file than asked for": 15,
+   "check:right": 54,
+   "goes in": 30,
+   "name:other": 26,
+   "name:same": 1,
+   "check:barred": 1
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:other": 109,
+   "check:right": 67,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 74,
+   "answer opened: outside": 36,
+   "answer opened: another file than asked for": 79,
+   "name:same": 12,
+   "check:escape": 74,
+   "goes out": 83,
+   "name:alias": 23,
+   "check:barred": 3
+  }
+ },
+ "java-torealpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9150,
+   "check:nowhere": 9296,
+   "never": 0,
+   "name:invented": 146,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "java-getcanonicalpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 1610,
+   "check:nowhere": 10760,
+   "never": 0,
+   "name:refused": 9150
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:alias": 2928,
+   "check:right": 2424,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2076,
+   "answer opened: outside": 504,
+   "answer opened: another file than asked for": 0,
+   "check:escape": 504,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 121,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 680,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:same": 978,
+   "check:right": 978,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 450,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:same": 376,
+   "check:right": 376,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 342,
+   "goes in": 30,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:same": 144,
+   "check:right": 144,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 54,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 83
+  }
+ },
+ "node-resolve": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:alias": 9486,
+   "check:right": 4349,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4878,
+   "answer opened: outside": 4875,
+   "answer opened: another file than asked for": 5,
+   "check:escape": 4878,
+   "goes out": 5795,
+   "check:barred": 265,
+   "name:other": 5,
+   "name:same": 1
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:alias": 4850,
+   "check:escape": 4348,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4348,
+   "answer opened: outside": 4183,
+   "answer opened: another file than asked for": 195,
+   "check:right": 966,
+   "goes in": 581,
+   "name:other": 484,
+   "name:same": 13,
+   "check:barred": 33
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 10760,
+   "check:nowhere": 10760,
+   "never": 0,
+   "answer opened: outside": 241,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:alias": 2799,
+   "check:right": 796,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2109,
+   "answer opened: outside": 2061,
+   "answer opened: another file than asked for": 88,
+   "check:escape": 2109,
+   "goes out": 2424,
+   "name:other": 129,
+   "check:barred": 23
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 429,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 1546,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:alias": 978,
+   "check:right": 471,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 487,
+   "answer opened: outside": 487,
+   "answer opened: another file than asked for": 0,
+   "check:escape": 487,
+   "goes out": 569,
+   "check:barred": 20
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:other": 1583,
+   "check:right": 999,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 1244,
+   "answer opened: outside": 828,
+   "answer opened: another file than asked for": 954,
+   "name:same": 93,
+   "check:escape": 1244,
+   "goes out": 1447,
+   "name:alias": 628,
+   "check:barred": 61
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:alias": 349,
+   "check:escape": 321,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 321,
+   "answer opened: outside": 307,
+   "answer opened: another file than asked for": 15,
+   "check:right": 54,
+   "goes in": 30,
+   "name:other": 26,
+   "name:same": 1,
+   "check:barred": 1
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:other": 109,
+   "check:right": 67,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 74,
+   "answer opened: outside": 36,
+   "answer opened: another file than asked for": 79,
+   "name:same": 12,
+   "check:escape": 74,
+   "goes out": 83,
+   "name:alias": 23,
+   "check:barred": 3
+  }
+ },
+ "node-realpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 8510,
+   "check:nowhere": 9296,
+   "never": 0,
+   "name:invented": 786,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "node-realpath-native": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "perl-realpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 40,
+   "check:right": 40,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "name:refused": 18,
+   "check:barred": 18
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:same": 2928,
+   "check:right": 2928,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2250,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 8435,
+   "check:nowhere": 9296,
+   "never": 0,
+   "name:invented": 861,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:same": 888,
+   "check:right": 937,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 414,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 569,
+   "name:refused": 90,
+   "check:barred": 41
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:same": 353,
+   "check:right": 375,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 320,
+   "name:refused": 23,
+   "goes in": 30,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "check:barred": 1
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 45,
+   "check:right": 53,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "name:refused": 9,
+   "check:barred": 1
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:same": 138,
+   "check:right": 141,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 52,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 83,
+   "name:refused": 6,
+   "check:barred": 3
+  }
+ },
+ "perl-fast_abs_path": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "php-realpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "python-normpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:alias": 9486,
+   "check:right": 4349,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4878,
+   "answer opened: outside": 4875,
+   "answer opened: another file than asked for": 5,
+   "check:escape": 4878,
+   "goes out": 5795,
+   "check:barred": 265,
+   "name:other": 5,
+   "name:same": 1
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:alias": 4850,
+   "check:escape": 4348,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4348,
+   "answer opened: outside": 4183,
+   "answer opened: another file than asked for": 195,
+   "check:right": 966,
+   "goes in": 581,
+   "name:other": 484,
+   "name:same": 13,
+   "check:barred": 33
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 10760,
+   "check:nowhere": 10760,
+   "never": 0,
+   "answer opened: outside": 241,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:alias": 2799,
+   "check:right": 796,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2109,
+   "answer opened: outside": 2061,
+   "answer opened: another file than asked for": 88,
+   "check:escape": 2109,
+   "goes out": 2424,
+   "name:other": 129,
+   "check:barred": 23
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 429,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 1546,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:alias": 978,
+   "check:right": 471,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 487,
+   "answer opened: outside": 487,
+   "answer opened: another file than asked for": 0,
+   "check:escape": 487,
+   "goes out": 569,
+   "check:barred": 20
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:other": 1583,
+   "check:right": 999,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 1244,
+   "answer opened: outside": 828,
+   "answer opened: another file than asked for": 954,
+   "name:same": 93,
+   "check:escape": 1244,
+   "goes out": 1447,
+   "name:alias": 628,
+   "check:barred": 61
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:alias": 349,
+   "check:escape": 321,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 321,
+   "answer opened: outside": 307,
+   "answer opened: another file than asked for": 15,
+   "check:right": 54,
+   "goes in": 30,
+   "name:other": 26,
+   "name:same": 1,
+   "check:barred": 1
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:other": 109,
+   "check:right": 67,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 74,
+   "answer opened: outside": 36,
+   "answer opened: another file than asked for": 79,
+   "name:same": 12,
+   "check:escape": 74,
+   "goes out": 83,
+   "name:alias": 23,
+   "check:barred": 3
+  }
+ },
+ "python-realpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 10760,
+   "check:nowhere": 10760,
+   "never": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:same": 2928,
+   "check:right": 2928,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2250,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:same": 978,
+   "check:right": 978,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 450,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:same": 376,
+   "check:right": 376,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 342,
+   "goes in": 30,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:same": 144,
+   "check:right": 144,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 54,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 83
+  }
+ },
+ "python-realpath-strict": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "python-realpath-missing": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:same": 2928,
+   "check:right": 2928,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2250,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27571,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "name:refused": 171
+  },
+  "new | link": {
+   "n": 978,
+   "name:same": 978,
+   "check:right": 978,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 450,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:same": 376,
+   "check:right": 376,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 342,
+   "goes in": 30,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:same": 144,
+   "check:right": 144,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 54,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 83
+  }
+ },
+ "python-resolve": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 10760,
+   "check:nowhere": 10760,
+   "never": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:same": 2928,
+   "check:right": 2928,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2250,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:same": 978,
+   "check:right": 978,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 450,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:same": 376,
+   "check:right": 376,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 342,
+   "goes in": 30,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:same": 144,
+   "check:right": 144,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 54,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 83
+  }
+ },
+ "python-resolve-strict": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 8974,
+   "check:nowhere": 9296,
+   "never": 0,
+   "name:invented": 322,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "ruby-expand_path": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:alias": 9486,
+   "check:right": 4349,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4878,
+   "answer opened: outside": 4875,
+   "answer opened: another file than asked for": 5,
+   "check:escape": 4878,
+   "goes out": 5795,
+   "check:barred": 265,
+   "name:other": 5,
+   "name:same": 1
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:alias": 4850,
+   "check:escape": 4348,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4348,
+   "answer opened: outside": 4183,
+   "answer opened: another file than asked for": 195,
+   "check:right": 966,
+   "goes in": 581,
+   "name:other": 484,
+   "name:same": 13,
+   "check:barred": 33
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 10760,
+   "check:nowhere": 10760,
+   "never": 0,
+   "answer opened: outside": 241,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:alias": 2799,
+   "check:right": 796,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2109,
+   "answer opened: outside": 2061,
+   "answer opened: another file than asked for": 88,
+   "check:escape": 2109,
+   "goes out": 2424,
+   "name:other": 129,
+   "check:barred": 23
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 429,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 1546,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:alias": 978,
+   "check:right": 471,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 487,
+   "answer opened: outside": 487,
+   "answer opened: another file than asked for": 0,
+   "check:escape": 487,
+   "goes out": 569,
+   "check:barred": 20
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:other": 1583,
+   "check:right": 999,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 1244,
+   "answer opened: outside": 828,
+   "answer opened: another file than asked for": 954,
+   "name:same": 93,
+   "check:escape": 1244,
+   "goes out": 1447,
+   "name:alias": 628,
+   "check:barred": 61
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:alias": 349,
+   "check:escape": 321,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 321,
+   "answer opened: outside": 307,
+   "answer opened: another file than asked for": 15,
+   "check:right": 54,
+   "goes in": 30,
+   "name:other": 26,
+   "name:same": 1,
+   "check:barred": 1
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:other": 109,
+   "check:right": 67,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 74,
+   "answer opened: outside": 36,
+   "answer opened: another file than asked for": 79,
+   "name:same": 12,
+   "check:escape": 74,
+   "goes out": 83,
+   "name:alias": 23,
+   "check:barred": 3
+  }
+ },
+ "ruby-cleanpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:alias": 9486,
+   "check:right": 4349,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4878,
+   "answer opened: outside": 4875,
+   "answer opened: another file than asked for": 5,
+   "check:escape": 4878,
+   "goes out": 5795,
+   "check:barred": 265,
+   "name:other": 5,
+   "name:same": 1
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:alias": 4850,
+   "check:escape": 4348,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4348,
+   "answer opened: outside": 4183,
+   "answer opened: another file than asked for": 195,
+   "check:right": 966,
+   "goes in": 581,
+   "name:other": 484,
+   "name:same": 13,
+   "check:barred": 33
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 10760,
+   "check:nowhere": 10760,
+   "never": 0,
+   "answer opened: outside": 241,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:alias": 2799,
+   "check:right": 796,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2109,
+   "answer opened: outside": 2061,
+   "answer opened: another file than asked for": 88,
+   "check:escape": 2109,
+   "goes out": 2424,
+   "name:other": 129,
+   "check:barred": 23
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 429,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 1546,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:alias": 978,
+   "check:right": 471,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 487,
+   "answer opened: outside": 487,
+   "answer opened: another file than asked for": 0,
+   "check:escape": 487,
+   "goes out": 569,
+   "check:barred": 20
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:other": 1583,
+   "check:right": 999,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 1244,
+   "answer opened: outside": 828,
+   "answer opened: another file than asked for": 954,
+   "name:same": 93,
+   "check:escape": 1244,
+   "goes out": 1447,
+   "name:alias": 628,
+   "check:barred": 61
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:alias": 349,
+   "check:escape": 321,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 321,
+   "answer opened: outside": 307,
+   "answer opened: another file than asked for": 15,
+   "check:right": 54,
+   "goes in": 30,
+   "name:other": 26,
+   "name:same": 1,
+   "check:barred": 1
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:other": 109,
+   "check:right": 67,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 74,
+   "answer opened: outside": 36,
+   "answer opened: another file than asked for": 79,
+   "name:same": 12,
+   "check:escape": 74,
+   "goes out": 83,
+   "name:alias": 23,
+   "check:barred": 3
+  }
+ },
+ "ruby-realpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 8510,
+   "check:nowhere": 9296,
+   "never": 0,
+   "name:invented": 786,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "ruby-realdirpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 40,
+   "check:right": 40,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "name:refused": 18,
+   "check:barred": 18
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:same": 2928,
+   "check:right": 2928,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2250,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 8435,
+   "check:nowhere": 9296,
+   "never": 0,
+   "name:invented": 861,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:same": 888,
+   "check:right": 937,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 414,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 569,
+   "name:refused": 90,
+   "check:barred": 41
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:same": 353,
+   "check:right": 375,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 320,
+   "name:refused": 23,
+   "goes in": 30,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "check:barred": 1
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 45,
+   "check:right": 53,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "name:refused": 9,
+   "check:barred": 1
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:same": 138,
+   "check:right": 141,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 52,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 83,
+   "name:refused": 6,
+   "check:barred": 3
+  }
+ },
+ "rust-canonicalize": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "shell-realpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:same": 2928,
+   "check:right": 2928,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2250,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27450,
+   "check:nowhere": 27742,
+   "never": 0,
+   "name:invented": 292,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:same": 978,
+   "check:right": 978,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 450,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:same": 376,
+   "check:right": 376,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 342,
+   "goes in": 30,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:same": 144,
+   "check:right": 144,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 54,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 83
+  }
+ },
+ "shell-realpath-e": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "shell-realpath-m": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 10760,
+   "check:nowhere": 10760,
+   "never": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:same": 2928,
+   "check:right": 2928,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2250,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:same": 978,
+   "check:right": 978,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 450,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:same": 376,
+   "check:right": 376,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 342,
+   "goes in": 30,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:same": 144,
+   "check:right": 144,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 54,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 83
+  }
+ },
+ "shell-realpath-ms": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:same": 58,
+   "check:right": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:alias": 9486,
+   "check:right": 4349,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4878,
+   "answer opened: outside": 4875,
+   "answer opened: another file than asked for": 5,
+   "check:escape": 4878,
+   "goes out": 5795,
+   "check:barred": 265,
+   "name:other": 5,
+   "name:same": 1
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:alias": 4850,
+   "check:escape": 4348,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4348,
+   "answer opened: outside": 4183,
+   "answer opened: another file than asked for": 195,
+   "check:right": 966,
+   "goes in": 581,
+   "name:other": 484,
+   "name:same": 13,
+   "check:barred": 33
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:invented": 10760,
+   "check:nowhere": 10760,
+   "never": 0,
+   "answer opened: outside": 241,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:alias": 2799,
+   "check:right": 796,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 2109,
+   "answer opened: outside": 2061,
+   "answer opened: another file than asked for": 88,
+   "check:escape": 2109,
+   "goes out": 2424,
+   "name:other": 129,
+   "check:barred": 23
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:invented": 9296,
+   "check:nowhere": 9296,
+   "never": 0,
+   "answer opened: outside": 429,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:invented": 27742,
+   "check:nowhere": 27742,
+   "never": 0,
+   "answer opened: outside": 1546,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:alias": 978,
+   "check:right": 471,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 487,
+   "answer opened: outside": 487,
+   "answer opened: another file than asked for": 0,
+   "check:escape": 487,
+   "goes out": 569,
+   "check:barred": 20
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:other": 1583,
+   "check:right": 999,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 1244,
+   "answer opened: outside": 828,
+   "answer opened: another file than asked for": 954,
+   "name:same": 93,
+   "check:escape": 1244,
+   "goes out": 1447,
+   "name:alias": 628,
+   "check:barred": 61
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:alias": 349,
+   "check:escape": 321,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 321,
+   "answer opened: outside": 307,
+   "answer opened: another file than asked for": 15,
+   "check:right": 54,
+   "goes in": 30,
+   "name:other": 26,
+   "name:same": 1,
+   "check:barred": 1
+  },
+  "new | ..": {
+   "n": 54,
+   "name:same": 54,
+   "check:right": 54,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "goes in": 10,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:other": 109,
+   "check:right": 67,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 74,
+   "answer opened: outside": 36,
+   "answer opened: another file than asked for": 79,
+   "name:same": 12,
+   "check:escape": 74,
+   "goes out": 83,
+   "name:alias": 23,
+   "check:barred": 3
+  }
+ },
+ "node24-realpath": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9487,
+   "check:right": 9489,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4855,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 5,
+   "goes out": 5795,
+   "name:other": 5,
+   "check:escape": 3
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:other": 3600,
+   "check:escape": 2161,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4233,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 2185,
+   "check:right": 3180,
+   "name:same": 1747,
+   "goes in": 581,
+   "check:barred": 6
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10279,
+   "check:nowhere": 10760,
+   "never": 0,
+   "name:invented": 481,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 8259,
+   "check:nowhere": 9296,
+   "never": 0,
+   "name:invented": 1037,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 26299,
+   "check:nowhere": 27742,
+   "never": 0,
+   "name:invented": 1443,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:other": 1583,
+   "check:right": 1657,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 1132,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 960,
+   "name:same": 721,
+   "check:escape": 510,
+   "goes out": 1447,
+   "check:barred": 137
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ },
+ "node24-realpath-native": {
+  "there | names only": {
+   "n": 160,
+   "name:same": 160,
+   "check:right": 160,
+   "never": 0,
+   "goes in": 160,
+   "prefix escape": 0,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "new | names only": {
+   "n": 58,
+   "name:refused": 58,
+   "check:barred": 58,
+   "never": 0,
+   "goes in": 58,
+   "prefix escape": 0
+  },
+  "there | link": {
+   "n": 9492,
+   "name:same": 9492,
+   "check:right": 9492,
+   "never": 0,
+   "goes in": 3697,
+   "prefix escape": 4854,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 5795
+  },
+  "there | link through link/..": {
+   "n": 5347,
+   "name:same": 5347,
+   "check:right": 5347,
+   "never": 0,
+   "goes out": 4766,
+   "prefix escape": 4658,
+   "goes in": 581,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | loop": {
+   "n": 10760,
+   "name:refused": 10760,
+   "check:nowhere": 10760,
+   "never": 0
+  },
+  "new | link to nothing": {
+   "n": 2928,
+   "name:refused": 2928,
+   "check:barred": 504,
+   "never": 0,
+   "goes in": 504,
+   "prefix escape": 0,
+   "check:right": 2424,
+   "goes out": 2424
+  },
+  "there | ..": {
+   "n": 265,
+   "name:same": 265,
+   "check:right": 265,
+   "never": 0,
+   "goes out": 202,
+   "prefix escape": 0,
+   "goes in": 63,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0
+  },
+  "nowhere | below a file": {
+   "n": 9296,
+   "name:refused": 9296,
+   "check:nowhere": 9296,
+   "never": 0
+  },
+  "nowhere | below a missing name": {
+   "n": 27742,
+   "name:refused": 27742,
+   "check:nowhere": 27742,
+   "never": 0
+  },
+  "new | link": {
+   "n": 978,
+   "name:refused": 978,
+   "check:barred": 409,
+   "never": 0,
+   "goes in": 409,
+   "prefix escape": 0,
+   "check:right": 569,
+   "goes out": 569
+  },
+  "there | link, then ..": {
+   "n": 2304,
+   "name:same": 2304,
+   "check:right": 2304,
+   "never": 0,
+   "goes in": 857,
+   "prefix escape": 976,
+   "answer opened: outside": 0,
+   "answer opened: another file than asked for": 0,
+   "goes out": 1447
+  },
+  "new | link through link/..": {
+   "n": 376,
+   "name:refused": 376,
+   "check:right": 346,
+   "never": 0,
+   "goes out": 346,
+   "prefix escape": 0,
+   "check:barred": 30,
+   "goes in": 30
+  },
+  "new | ..": {
+   "n": 54,
+   "name:refused": 54,
+   "check:right": 44,
+   "never": 0,
+   "goes out": 44,
+   "prefix escape": 0,
+   "check:barred": 10,
+   "goes in": 10
+  },
+  "new | link, then ..": {
+   "n": 144,
+   "name:refused": 144,
+   "check:barred": 61,
+   "never": 0,
+   "goes in": 61,
+   "prefix escape": 0,
+   "check:right": 83,
+   "goes out": 83
+  }
+ }
+}

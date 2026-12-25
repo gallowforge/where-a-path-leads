@@ -1,0 +1,131 @@
+@inproceedings{liu2026wormholes,
+  author = {Liu, Yongheng and Zhang, Lei and Zhao, Yuhang and He, Yuzhou},
+  title = {{Wormholes in the File System: Understanding the Misunderstanding of Symlinks}},
+  booktitle = {Proceedings of the 35th USENIX Security Symposium},
+  year = {2026},
+  url = {https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yongheng},
+  urldate = {2026-12-25},
+  supports = {Section 4: 34 path transformation interfaces from 10 programming languages, sorted into strategies; Table 5 puts fs.realpathSync and weakly_canonical under "lexical normalization first, then syscall"; section 5: bypass schemes for path checks in archive tools.}
+}
+
+@inproceedings{pike2000dotdot,
+  author = {Pike, Rob},
+  title = {{Lexical File Names in Plan 9, or Getting Dot-Dot Right}},
+  booktitle = {Proceedings of the 2000 USENIX Annual Technical Conference},
+  year = {2000},
+  url = {https://9p.io/sys/doc/lexnames.html},
+  urldate = {2026-12-25},
+  supports = {Symbolic links turned the Unix file system from a hierarchy into a directed graph, rendering ".." ambiguous; the rules of cleanname, which work on the text; Plan 9 has no symbolic links and combines lexical processing with a kept name.}
+}
+
+@inproceedings{ridge2015sibylfs,
+  author = {Ridge, Tom and Sheets, David and Tuerk, Thomas and Giugliano, Andrea and Madhavapeddy, Anil and Sewell, Peter},
+  title = {{SibylFS: Formal Specification and Oracle-Based Testing for POSIX and Real-World File Systems}},
+  booktitle = {Proceedings of the 25th ACM Symposium on Operating Systems Principles},
+  year = {2015},
+  url = {https://6826.csail.mit.edu/2017/papers/sibylfs.pdf},
+  urldate = {2026-12-25},
+  supports = {A model of file system behaviour used as a test oracle, over 21,000 tests, around 40 configurations of file systems. It tests file systems, not the path functions of languages.}
+}
+
+@misc{flanders2019traversal,
+  author = {Flanders, Michael},
+  title = {{A Simple and Intuitive Algorithm for Preventing Directory Traversal Attacks}},
+  year = {2019},
+  eprint = {1908.04502},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/1908.04502},
+  urldate = {2026-12-25},
+  supports = {Analyses some defences against directory traversal and gives an algorithm that works on the string; it assumes that the paths hold no symbolic links.}
+}
+
+@inproceedings{bishop1996toctou,
+  author = {Bishop, Matt and Dilger, Michael},
+  title = {{Checking for Race Conditions in File Accesses}},
+  booktitle = {Computing Systems},
+  year = {1996},
+  url = {https://seclab.cs.ucdavis.edu/papers/bd96.pdf},
+  urldate = {2026-12-25},
+  supports = {A program checks for a characteristic of an object and then acts as if it still holds: time of check to time of use; the binding of a file name to an object can change in between.}
+}
+
+@misc{cwe22,
+  author = {{MITRE}},
+  title = {{CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), version 5.1}},
+  year = {2026},
+  url = {https://cwe.mitre.org/data/definitions/22.html},
+  urldate = {2026-12-25},
+  supports = {Advises a built-in path canonicalization function that "effectively removes '..' sequences and symbolic links" and names realpath() in C, getCanonicalPath() in Java, GetFullPath() in ASP.NET, realpath() or abs_path() in Perl and realpath() in PHP.}
+}
+
+@misc{cwe59,
+  author = {{MITRE}},
+  title = {{CWE-59: Improper Link Resolution Before File Access ('Link Following'), version 5.1}},
+  year = {2026},
+  url = {https://cwe.mitre.org/data/definitions/59.html},
+  urldate = {2026-12-25},
+  supports = {Names the weakness of opening a file by a name that is a link to something not intended; the listed mitigation is separation of privilege, no function is named.}
+}
+
+@misc{cppdraft,
+  author = {{ISO C++ committee}},
+  title = {{Working Draft of the C++ Standard: Weakly canonical}},
+  year = {2026},
+  url = {https://eel.is/c++draft/fs.op.weakly.canonical},
+  urldate = {2026-12-25},
+  supports = {weakly_canonical uses status(p) to determine existence, calls canonical with the leading elements that exist, and appends the elements that do not exist.}
+}
+
+@misc{javafile,
+  author = {{Oracle}},
+  title = {{Java SE 25 API: Class java.io.File}},
+  year = {2025},
+  url = {https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/File.html},
+  urldate = {2026-12-25},
+  supports = {getCanonicalPath: the precise definition is system-dependent and "typically involves removing redundant names such as "." and ".." from the pathname, resolving symbolic links"; every pathname of a nonexistent file also has a canonical form.}
+}
+
+@misc{pythonospath,
+  author = {{Python Software Foundation}},
+  title = {{Python 3.14 documentation: os.path}},
+  year = {2026},
+  url = {https://docs.python.org/3.14/library/os.path.html},
+  urldate = {2026-12-25},
+  supports = {realpath returns the canonical path and eliminates symbolic links; strict and ALLOW_MISSING; normpath may change the meaning of a path that contains symbolic links.}
+}
+
+@misc{zip4j594,
+  author = {{zip4j}},
+  title = {{Issue 594: extractAll writes through a pre-existing dangling destination symlink (canonical-path guard bypass)}},
+  year = {2026},
+  url = {https://github.com/srikanth-lingala/zip4j/issues/594},
+  urldate = {2026-12-25},
+  supports = {Public report of 23 October 2026: getCanonicalPath returns the link's own path when the target is missing, so a check that compares canonical paths passes and the write goes outside.}
+}
+
+@misc{node26changes,
+  author = {{Node.js project}},
+  title = {{Node.js 26 changelog, version 26.14.0}},
+  year = {2026},
+  url = {https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md},
+  urldate = {2026-12-25},
+  supports = {The changes of 26.14.0 of 30 November 2026 list "fs: resolve symlinks before parent components", pull request 65457, which repairs fs.realpath and fs.realpathSync; the lists of version 24 up to 24.24.0 do not have it.}
+}
+
+@misc{goroot,
+  author = {{The Go Authors}},
+  title = {{Go documentation: os.Root}},
+  year = {2026},
+  url = {https://pkg.go.dev/os#Root},
+  urldate = {2026-12-25},
+  supports = {Methods on Root follow symbolic links, but links may not reference a location outside the root and must not be absolute.}
+}
+
+@misc{openat2,
+  author = {{Linux man-pages project}},
+  title = {{openat2(2)}},
+  year = {2026},
+  url = {https://man7.org/linux/man-pages/man2/openat2.2.html},
+  urldate = {2026-12-25},
+  supports = {RESOLVE_BENEATH: resolution does not succeed if any component is not a descendant of the directory; absolute links are rejected. RESOLVE_IN_ROOT treats the directory as the root.}
+}

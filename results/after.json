@@ -1,0 +1,195 @@
+{
+ "recipes": {
+  "c": {
+   "escape": 0,
+   "barred": 568,
+   "barred, file exists": 0,
+   "barred, link to nothing": 504,
+   "another place": 0,
+   "answer opened: outside": 0
+  },
+  "cpp": {
+   "escape": 0,
+   "barred": 568,
+   "barred, file exists": 0,
+   "barred, link to nothing": 504,
+   "another place": 0,
+   "answer opened: outside": 0
+  },
+  "cs": {
+   "escape": 0,
+   "barred": 568,
+   "barred, file exists": 0,
+   "barred, link to nothing": 504,
+   "another place": 0,
+   "answer opened: outside": 0
+  },
+  "go": {
+   "escape": 0,
+   "barred": 568,
+   "barred, file exists": 0,
+   "barred, link to nothing": 504,
+   "another place": 0,
+   "answer opened: outside": 0
+  },
+  "java": {
+   "escape": 0,
+   "barred": 568,
+   "barred, file exists": 0,
+   "barred, link to nothing": 504,
+   "another place": 0,
+   "answer opened: outside": 0
+  },
+  "node": {
+   "escape": 0,
+   "barred": 568,
+   "barred, file exists": 0,
+   "barred, link to nothing": 504,
+   "another place": 0,
+   "answer opened: outside": 0
+  },
+  "php": {
+   "escape": 0,
+   "barred": 568,
+   "barred, file exists": 0,
+   "barred, link to nothing": 504,
+   "another place": 0,
+   "answer opened: outside": 0
+  },
+  "rust": {
+   "escape": 0,
+   "barred": 568,
+   "barred, file exists": 0,
+   "barred, link to nothing": 504,
+   "another place": 0,
+   "answer opened: outside": 0
+  }
+ },
+ "openers, harmless paths": {
+  "RESOLVE_BENEATH | opened | stays inside": 2346,
+  "RESOLVE_BENEATH | refused | steps outside or uses an absolute link": 4020,
+  "os.Root | opened | stays inside": 2346,
+  "os.Root | refused | steps outside or uses an absolute link": 4020
+ },
+ "new files": 4392,
+ "new files, right": {
+  "c-realpath": 0,
+  "cpp-lexically_normal": 97,
+  "cpp-canonical": 0,
+  "cpp-weakly_canonical": 1464,
+  "cs-getfullpath": 97,
+  "cs-resolvelinktarget": 264,
+  "go-clean": 97,
+  "go-evalsymlinks": 0,
+  "java-normalize": 97,
+  "java-torealpath": 0,
+  "java-getcanonicalpath": 1464,
+  "node-resolve": 97,
+  "node-realpath": 0,
+  "node-realpath-native": 0,
+  "perl-realpath": 4392,
+  "perl-fast_abs_path": 0,
+  "php-realpath": 0,
+  "python-normpath": 97,
+  "python-realpath": 4392,
+  "python-realpath-strict": 0,
+  "python-realpath-missing": 4392,
+  "python-resolve": 4392,
+  "python-resolve-strict": 0,
+  "ruby-expand_path": 97,
+  "ruby-cleanpath": 97,
+  "ruby-realpath": 0,
+  "ruby-realdirpath": 4392,
+  "rust-canonicalize": 0,
+  "shell-realpath": 4392,
+  "shell-realpath-e": 0,
+  "shell-realpath-m": 4392,
+  "shell-realpath-ms": 97
+ },
+ "groups, a final slash counts": 9,
+ "hard": {
+  "cases": {
+   "link to a dead link": "new",
+   "dead link, slash in it": null,
+   "dead link through a missing folder": null,
+   "dead link into a missing folder": null,
+   "dead link through a link": "new",
+   "new behind a link": "new",
+   "new, slash": null,
+   "new, dot": null,
+   "new, dots": null,
+   "new, dots, out": null,
+   "loop, dots": null,
+   "file, dots": null,
+   "locked": null,
+   "locked, dead link": null,
+   "not listed, new": "new",
+   "not listed": "there",
+   "not listed, dead link": "new",
+   "listed, no way in": null,
+   "space at the end": "new",
+   "backslash": "new",
+   "plain new": "new",
+   "plain file": "there",
+   "file outside": "there",
+   "new, other name of the folder": "new",
+   "outside, other name": "new",
+   "dead link, other name": "new"
+  },
+  "failed": {
+   "c-realpath": {},
+   "cpp-canonical": {},
+   "go-evalsymlinks": {},
+   "java-torealpath": {},
+   "node-realpath-native": {},
+   "perl-realpath": {},
+   "php-realpath": {},
+   "python-realpath-strict": {},
+   "python-realpath-missing": {},
+   "ruby-realpath": {},
+   "ruby-realdirpath": {},
+   "rust-canonicalize": {},
+   "shell-realpath-e": {},
+   "java-getcanonicalpath": {
+    "outside, called inside": [
+     "link to a dead link",
+     "dead link through a link",
+     "not listed, dead link",
+     "dead link, other name"
+    ],
+    "answer opens outside": [
+     "link to a dead link",
+     "dead link through a link",
+     "new, dots, out",
+     "file, dots",
+     "not listed, dead link",
+     "dead link, other name"
+    ]
+   },
+   "cpp-weakly_canonical": {
+    "outside, called inside": [
+     "link to a dead link",
+     "dead link through a link",
+     "not listed, dead link",
+     "dead link, other name"
+    ],
+    "answer opens outside": [
+     "link to a dead link",
+     "dead link through a link",
+     "new, dots, out",
+     "file, dots",
+     "not listed, dead link",
+     "dead link, other name"
+    ]
+   },
+   "recipe c": {},
+   "recipe cpp": {},
+   "recipe go": {},
+   "recipe rust": {},
+   "recipe java": {},
+   "recipe node": {},
+   "recipe php": {},
+   "recipe cs": {}
+  }
+ }
+}

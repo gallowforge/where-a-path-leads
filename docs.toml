@@ -1,0 +1,112 @@
+# What the documentation of each function says about links, ".." and missing files. Pages opened on 25 December 2026; harness/quotes.py finds every quote again.
+# links: "none" (says that links are not followed or the disk is not read), "silent" (no word on links), "all", "last"
+[c-realpath]
+url = "https://man7.org/linux/man-pages/man3/realpath.3.html"
+quote = "realpath() expands all symbolic links and resolves references to /./, /../ and extra '/' characters"
+links = "all"
+[cpp-lexically_normal]
+url = "https://eel.is/c++draft/fs.path.generic"
+quote = "As long as any appear, remove a non-dot-dot filename immediately followed by a directory-separator and a dot-dot filename"
+links = "none"
+[cpp-weakly_canonical]
+url = "https://eel.is/c++draft/fs.op.weakly.canonical"
+quote = "Using status(p) or status(p, ec), respectively, to determine existence, return a path composed by operator/= from the result of calling canonical with a path argument composed of the leading elements of p that exist, if any, followed by the elements of p that do not exist, if any."
+links = "all"
+[cpp-canonical]
+url = "https://eel.is/c++draft/fs.op.canonical"
+quote = "Converts p to an absolute path that has no symbolic link, dot, or dot-dot elements in its pathname in the generic format."
+links = "all"
+[cs-getfullpath]
+url = "https://learn.microsoft.com/en-us/dotnet/api/system.io.path.getfullpath?view=net-10.0"
+quote = "The file or directory specified by path is not required to exist."
+links = "silent"
+[cs-resolvelinktarget]
+url = "https://learn.microsoft.com/en-us/dotnet/api/system.io.file.resolvelinktarget?view=net-10.0"
+quote = "true to follow links to the final target; false to return the immediate next link."
+links = "last"
+[go-clean]
+url = "https://pkg.go.dev/path/filepath"
+quote = "Clean returns the shortest path name equivalent to path by purely lexical processing."
+links = "none"
+[go-evalsymlinks]
+url = "https://pkg.go.dev/path/filepath"
+quote = "EvalSymlinks returns the path name after the evaluation of any symbolic links."
+links = "all"
+[java-normalize]
+url = "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/nio/file/Path.html"
+quote = "Eliminating \"..\" and a preceding name from a path may result in the path that locates a different file than the original path. This can arise when the preceding name is a symbolic link."
+links = "none"
+[java-torealpath]
+url = "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/nio/file/Path.html"
+quote = "Returns the real path of an existing file."
+links = "all"
+[java-getcanonicalpath]
+url = "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/File.html"
+quote = "This typically involves removing redundant names such as \".\" and \"..\" from the pathname, resolving symbolic links"
+links = "all"
+[node-resolve]
+url = "https://nodejs.org/docs/latest-v26.x/api/path.html"
+quote = "The resulting path is normalized and trailing slashes are removed"
+links = "silent"
+[node-realpath]
+url = "https://nodejs.org/docs/latest-v26.x/api/fs.html"
+quote = "computes the canonical pathname by resolving ., .., and symbolic links."
+links = "all"
+[perl-realpath]
+url = "https://perldoc.perl.org/Cwd"
+quote = "Symbolic links and relative-path components (\".\" and \"..\") are resolved to return the canonical pathname, just like realpath(3)."
+links = "all"
+[perl-fast_abs_path]
+url = "https://perldoc.perl.org/Cwd"
+quote = "A more dangerous, but potentially faster version of abs_path."
+links = "all"
+[php-realpath]
+url = "https://www.php.net/manual/en/function.realpath.php"
+quote = "realpath() returns false on failure, e.g. if the file does not exist."
+links = "all"
+[python-normpath]
+url = "https://docs.python.org/3.14/library/os.path.html"
+quote = "This string manipulation may change the meaning of a path that contains symbolic links."
+links = "none"
+[python-realpath]
+url = "https://docs.python.org/3.14/library/os.path.html"
+quote = "Return the canonical path of the specified filename, eliminating any symbolic links encountered in the path"
+links = "all"
+[python-resolve]
+url = "https://docs.python.org/3.14/library/pathlib.html"
+quote = "If strict is False, the path is resolved as far as possible and any remainder is appended without checking whether it exists."
+links = "all"
+[ruby-expand_path]
+url = "https://docs.ruby-lang.org/en/3.4/File.html"
+quote = "Converts a pathname to an absolute pathname."
+links = "silent"
+[ruby-cleanpath]
+url = "https://docs.ruby-lang.org/en/3.4/Pathname.html"
+quote = "Returns clean pathname of self with consecutive slashes and useless dots removed. The filesystem is not accessed."
+links = "none"
+[ruby-realpath]
+url = "https://docs.ruby-lang.org/en/3.4/File.html"
+quote = "Returns the real (absolute) pathname of pathname in the actual filesystem not containing symlinks or useless dots."
+links = "all"
+[ruby-realdirpath]
+url = "https://docs.ruby-lang.org/en/3.4/File.html"
+quote = "The last component of the real pathname can be nonexistent."
+links = "all"
+[rust-canonicalize]
+url = "https://doc.rust-lang.org/stable/std/fs/fn.canonicalize.html"
+quote = "Returns the canonical, absolute form of a path with all intermediate components normalized and symbolic links resolved."
+links = "all"
+[shell-realpath]
+url = "https://man7.org/linux/man-pages/man1/realpath.1.html"
+quote = "all but the last component must exist (default)"
+links = "all"
+[shell-realpath-ms]
+url = "https://man7.org/linux/man-pages/man1/realpath.1.html"
+quote = "don't expand symlinks"
+links = "none"
+# The advice that the paper tests, "Potential Mitigations, Implementation, Input Validation". Version 5.1 of the list, the page last changed on 16 December 2026; SHA-256 of the page as we saved it: 3685fec55d721c132eadd7e8df6b9e340eeb9de33be864181e63b534abde938c.
+[cwe-22]
+url = "https://cwe.mitre.org/data/definitions/22.html"
+quote = "Use a built-in path canonicalization function (such as realpath() in C) that produces the canonical version of the pathname, which effectively removes \"..\" sequences and symbolic links (CWE-23, CWE-59). This includes: realpath() in C getCanonicalPath() in Java GetFullPath() in ASP.NET realpath() or abs_path() in Perl realpath() in PHP"
+links = "all"
+names = ["c-realpath", "java-getcanonicalpath", "cs-getfullpath", "perl-realpath", "php-realpath"]

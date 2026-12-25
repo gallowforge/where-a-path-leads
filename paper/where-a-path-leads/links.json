@@ -1,0 +1,72 @@
+{
+ "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yongheng": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://9p.io/sys/doc/lexnames.html": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://6826.csail.mit.edu/2017/papers/sibylfs.pdf": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://arxiv.org/abs/1908.04502": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://github.com/srikanth-lingala/zip4j/issues/594": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://cwe.mitre.org/data/definitions/22.html": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://cwe.mitre.org/data/definitions/59.html": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/File.html": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://eel.is/c++draft/fs.op.weakly.canonical": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://pkg.go.dev/os#Root": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://man7.org/linux/man-pages/man2/openat2.2.html": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://seclab.cs.ucdavis.edu/papers/bd96.pdf": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://docs.python.org/3.14/library/os.path.html": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ }
+}

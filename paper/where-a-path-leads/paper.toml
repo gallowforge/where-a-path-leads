@@ -1,0 +1,31 @@
+title = "Is this file in that folder? The advice, tested"
+short = "Is this file in that folder? The advice, tested"
+author = "Ali Husain"
+home = "https://gallowforge.dev/"
+role = "Software engineer and product designer"
+foot = "Ali Husain · Gallowforge"
+date = 2026-12-25
+status = "Preprint, not peer reviewed"
+series = "Measurement papers"
+lede = "Of the five functions that CWE, the public list of software weaknesses, advises for the check whether a file is inside a folder, three never called an outside file inside on Linux, and two did: getCanonicalPath of Java for {{g.nothing.escape:kn}} outside paths, GetFullPath of .NET for {{g.text.escape}}. In {{lang.new.none:kn}} languages no function that we tested is right for every new file."
+lede_holds = "cwe.n.v == 5 and cwe.held.v == 3 and g.nothing.escape.v > 0 and lang.new.none.v == 8"
+keywords = ["path traversal", "symbolic links", "realpath", "canonicalization", "standard libraries", "containment check", "CWE-22"]
+causal_design = false
+labels_by_model = false
+max_pages = 6
+
+[opening]
+case = "answers"
+figure = "field"
+number = "g.nothing.escape:kn"
+
+[print]
+figure_on_page_one = true
+
+[abstract]
+min_words = 120
+max_words = 250
+
+[analysis]
+script = "analysis.py"
+inputs = ["data/tally.json", "data/whole.json", "data/doors.json", "data/predictions.json", "data/after.json", "data/shown.json", "data/quotes.json", "data/functions.py"]

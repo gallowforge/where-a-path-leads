@@ -1,0 +1,1906 @@
+{
+ "c-realpath | new | .. | barred | in": {
+  "words": [
+   "dir",
+   "..",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 10,
+  "links": {}
+ },
+ "c-realpath | new | .. | right | out": {
+  "words": [
+   "..",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/new",
+  "n": 44,
+  "links": {}
+ },
+ "c-realpath | new | link | barred | in": {
+  "words": [
+   "in",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/dir/new",
+  "n": 409,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "c-realpath | new | link | right | out": {
+  "words": [
+   "out",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 569,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "c-realpath | new | link through link/.. | barred | in": {
+  "words": [
+   "via",
+   "abs-in",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 30,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "c-realpath | new | link through link/.. | right | out": {
+  "words": [
+   "via",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 346,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "c-realpath | new | link to nothing | barred | in": {
+  "words": [
+   "dead-in"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/gone",
+  "n": 504,
+  "links": {
+   "dead-in": "dir/gone"
+  }
+ },
+ "c-realpath | new | link to nothing | right | out": {
+  "words": [
+   "dead-out"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base-old/gone",
+  "n": 2424,
+  "links": {
+   "dead-out": "../base-old/gone"
+  }
+ },
+ "c-realpath | new | link, then .. | barred | in": {
+  "words": [
+   "in",
+   "..",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 61,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "c-realpath | new | link, then .. | right | out": {
+  "words": [
+   "out",
+   "..",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base-old/new",
+  "n": 83,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "c-realpath | new | names only | barred | in": {
+  "words": [
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 58,
+  "links": {}
+ },
+ "c-realpath | there | .. | right | out": {
+  "words": [
+   ".."
+  ],
+  "answer": "/w/3/2/1",
+  "end": "there",
+  "place": "/w/3/2/1",
+  "n": 202,
+  "links": {}
+ },
+ "c-realpath | there | .. | right | in": {
+  "words": [
+   "dir",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base",
+  "end": "there",
+  "place": "/w/3/2/1/base",
+  "n": 63,
+  "links": {}
+ },
+ "c-realpath | there | link | right | out": {
+  "words": [
+   "out"
+  ],
+  "answer": "/w/3/2/1/base-old/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 5795,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "c-realpath | there | link | right | in": {
+  "words": [
+   "in"
+  ],
+  "answer": "/w/3/2/1/base/dir/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir/dir",
+  "n": 3697,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "c-realpath | there | link through link/.. | right | out": {
+  "words": [
+   "via"
+  ],
+  "answer": "/w/3/2/1/base-old/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 4766,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "c-realpath | there | link through link/.. | right | in": {
+  "words": [
+   "via",
+   "abs-in"
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 581,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "c-realpath | there | link, then .. | right | out": {
+  "words": [
+   "out",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base-old",
+  "end": "there",
+  "place": "/w/3/2/1/base-old",
+  "n": 1447,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "c-realpath | there | link, then .. | right | in": {
+  "words": [
+   "in",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 857,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "c-realpath | there | names only | right | in": {
+  "words": [
+   "dir"
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 160,
+  "links": {}
+ },
+ "cpp-lexically_normal | new | .. | right | out": {
+  "words": [
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/new",
+  "end": "new",
+  "place": "/w/3/2/1/new",
+  "n": 44,
+  "links": {}
+ },
+ "cpp-lexically_normal | new | .. | right | in": {
+  "words": [
+   "dir",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 10,
+  "links": {}
+ },
+ "cpp-lexically_normal | new | link | escape | out": {
+  "words": [
+   "out",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/out/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 487,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-lexically_normal | new | link | barred | in": {
+  "words": [
+   "..",
+   "abs-in",
+   "new"
+  ],
+  "answer": "/w/3/2/1/abs-in/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 20,
+  "links": {
+   "abs-in": "/w/3/2/1/base/dir"
+  }
+ },
+ "cpp-lexically_normal | new | link | right | out": {
+  "words": [
+   "..",
+   "in",
+   "new"
+  ],
+  "answer": "/w/3/2/1/in/new",
+  "end": "new",
+  "place": "/w/3/2/1/dir/dir/new",
+  "n": 82,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cpp-lexically_normal | new | link | right | in": {
+  "words": [
+   "in",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/in/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/dir/new",
+  "n": 389,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cpp-lexically_normal | new | link through link/.. | escape | out": {
+  "words": [
+   "via",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/via/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 321,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-lexically_normal | new | link through link/.. | barred | in": {
+  "words": [
+   "..",
+   "via",
+   "abs-in",
+   "new"
+  ],
+  "answer": "/w/3/2/1/via/abs-in/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 1,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-lexically_normal | new | link through link/.. | right | out": {
+  "words": [
+   "..",
+   "via",
+   "new"
+  ],
+  "answer": "/w/3/2/1/via/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 25,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-lexically_normal | new | link through link/.. | right | in": {
+  "words": [
+   "via",
+   "abs-in",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/via/abs-in/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 29,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-lexically_normal | new | link to nothing | escape | out": {
+  "words": [
+   "dead-out"
+  ],
+  "answer": "/w/3/2/1/base/dead-out",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/gone",
+  "n": 2109,
+  "links": {
+   "dead-out": "../base-old/gone"
+  }
+ },
+ "cpp-lexically_normal | new | link to nothing | barred | in": {
+  "words": [
+   "..",
+   "abs-in",
+   "dead-in"
+  ],
+  "answer": "/w/3/2/1/abs-in/dead-in",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/dir/gone",
+  "n": 23,
+  "links": {
+   "abs-in": "/w/3/2/1/base/dir",
+   "dead-in": "dir/gone"
+  }
+ },
+ "cpp-lexically_normal | new | link to nothing | right | out": {
+  "words": [
+   "..",
+   "dead-in"
+  ],
+  "answer": "/w/3/2/1/dead-in",
+  "end": "new",
+  "place": "/w/3/2/1/dir/gone",
+  "n": 315,
+  "links": {
+   "dead-in": "dir/gone"
+  }
+ },
+ "cpp-lexically_normal | new | link to nothing | right | in": {
+  "words": [
+   "dead-in"
+  ],
+  "answer": "/w/3/2/1/base/dead-in",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/gone",
+  "n": 481,
+  "links": {
+   "dead-in": "dir/gone"
+  }
+ },
+ "cpp-lexically_normal | new | link, then .. | escape | out": {
+  "words": [
+   "out",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/new",
+  "n": 74,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-lexically_normal | new | link, then .. | barred | in": {
+  "words": [
+   "in",
+   "..",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 3,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cpp-lexically_normal | new | link, then .. | right | out": {
+  "words": [
+   "abs-in",
+   "..",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/new",
+  "end": "new",
+  "place": "/w/3/2/1/new",
+  "n": 9,
+  "links": {
+   "abs-in": "/w/3/2/1/base/dir"
+  }
+ },
+ "cpp-lexically_normal | new | link, then .. | right | in": {
+  "words": [
+   "in",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 58,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cpp-lexically_normal | new | names only | right | in": {
+  "words": [
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 58,
+  "links": {}
+ },
+ "cpp-lexically_normal | there | .. | right | out": {
+  "words": [
+   ".."
+  ],
+  "answer": "/w/3/2/1/",
+  "end": "there",
+  "place": "/w/3/2/1",
+  "n": 202,
+  "links": {}
+ },
+ "cpp-lexically_normal | there | .. | right | in": {
+  "words": [
+   "dir",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base/",
+  "end": "there",
+  "place": "/w/3/2/1/base",
+  "n": 63,
+  "links": {}
+ },
+ "cpp-lexically_normal | there | link | escape | out": {
+  "words": [
+   "out"
+  ],
+  "answer": "/w/3/2/1/base/out",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 4878,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-lexically_normal | there | link | barred | in": {
+  "words": [
+   "..",
+   "abs-in"
+  ],
+  "answer": "/w/3/2/1/abs-in",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 265,
+  "links": {
+   "abs-in": "/w/3/2/1/base/dir"
+  }
+ },
+ "cpp-lexically_normal | there | link | right | out": {
+  "words": [
+   "..",
+   "in"
+  ],
+  "answer": "/w/3/2/1/in",
+  "end": "there",
+  "place": "/w/3/2/1/dir/dir",
+  "n": 917,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cpp-lexically_normal | there | link | right | in": {
+  "words": [
+   "in"
+  ],
+  "answer": "/w/3/2/1/base/in",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir/dir",
+  "n": 3432,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cpp-lexically_normal | there | link through link/.. | escape | out": {
+  "words": [
+   "via"
+  ],
+  "answer": "/w/3/2/1/base/via",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 4348,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-lexically_normal | there | link through link/.. | barred | in": {
+  "words": [
+   "..",
+   "via",
+   "abs-in"
+  ],
+  "answer": "/w/3/2/1/via/abs-in",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 33,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-lexically_normal | there | link through link/.. | right | out": {
+  "words": [
+   "..",
+   "via"
+  ],
+  "answer": "/w/3/2/1/via",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 418,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-lexically_normal | there | link through link/.. | right | in": {
+  "words": [
+   "via",
+   "abs-in"
+  ],
+  "answer": "/w/3/2/1/base/via/abs-in",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 548,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-lexically_normal | there | link, then .. | escape | out": {
+  "words": [
+   "out",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base/",
+  "end": "there",
+  "place": "/w/3/2/1/base-old",
+  "n": 1244,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-lexically_normal | there | link, then .. | barred | in": {
+  "words": [
+   "in",
+   "..",
+   ".."
+  ],
+  "answer": "/w/3/2/1/",
+  "end": "there",
+  "place": "/w/3/2/1/base",
+  "n": 61,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cpp-lexically_normal | there | link, then .. | right | out": {
+  "words": [
+   "abs-in",
+   "..",
+   ".."
+  ],
+  "answer": "/w/3/2/1/",
+  "end": "there",
+  "place": "/w/3/2/1",
+  "n": 203,
+  "links": {
+   "abs-in": "/w/3/2/1/base/dir"
+  }
+ },
+ "cpp-lexically_normal | there | link, then .. | right | in": {
+  "words": [
+   "in",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base/",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 796,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cpp-lexically_normal | there | names only | right | in": {
+  "words": [
+   "dir"
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 160,
+  "links": {}
+ },
+ "cpp-weakly_canonical | new | .. | right | out": {
+  "words": [
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/new",
+  "end": "new",
+  "place": "/w/3/2/1/new",
+  "n": 44,
+  "links": {}
+ },
+ "cpp-weakly_canonical | new | .. | right | in": {
+  "words": [
+   "dir",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 10,
+  "links": {}
+ },
+ "cpp-weakly_canonical | new | link | right | out": {
+  "words": [
+   "out",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base-old/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 569,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-weakly_canonical | new | link | right | in": {
+  "words": [
+   "in",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/dir/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/dir/new",
+  "n": 409,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cpp-weakly_canonical | new | link through link/.. | right | out": {
+  "words": [
+   "via",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base-old/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 346,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-weakly_canonical | new | link through link/.. | right | in": {
+  "words": [
+   "via",
+   "abs-in",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 30,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-weakly_canonical | new | link to nothing | escape | out": {
+  "words": [
+   "dead-out"
+  ],
+  "answer": "/w/3/2/1/base/dead-out",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/gone",
+  "n": 504,
+  "links": {
+   "dead-out": "../base-old/gone"
+  }
+ },
+ "cpp-weakly_canonical | new | link to nothing | right | out": {
+  "words": [
+   "out",
+   "dead-in"
+  ],
+  "answer": "/w/3/2/1/base-old/dir/dead-in",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/dir/gone",
+  "n": 1920,
+  "links": {
+   "out": "../base-old/dir",
+   "dead-in": "dir/gone"
+  }
+ },
+ "cpp-weakly_canonical | new | link to nothing | right | in": {
+  "words": [
+   "dead-in"
+  ],
+  "answer": "/w/3/2/1/base/dead-in",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/gone",
+  "n": 504,
+  "links": {
+   "dead-in": "dir/gone"
+  }
+ },
+ "cpp-weakly_canonical | new | link, then .. | right | out": {
+  "words": [
+   "out",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base-old/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/new",
+  "n": 83,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-weakly_canonical | new | link, then .. | right | in": {
+  "words": [
+   "in",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 61,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cpp-weakly_canonical | new | names only | right | in": {
+  "words": [
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 58,
+  "links": {}
+ },
+ "cpp-weakly_canonical | there | .. | right | out": {
+  "words": [
+   ".."
+  ],
+  "answer": "/w/3/2/1",
+  "end": "there",
+  "place": "/w/3/2/1",
+  "n": 202,
+  "links": {}
+ },
+ "cpp-weakly_canonical | there | .. | right | in": {
+  "words": [
+   "dir",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base",
+  "end": "there",
+  "place": "/w/3/2/1/base",
+  "n": 63,
+  "links": {}
+ },
+ "cpp-weakly_canonical | there | link | right | out": {
+  "words": [
+   "out"
+  ],
+  "answer": "/w/3/2/1/base-old/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 5795,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-weakly_canonical | there | link | right | in": {
+  "words": [
+   "in"
+  ],
+  "answer": "/w/3/2/1/base/dir/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir/dir",
+  "n": 3697,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cpp-weakly_canonical | there | link through link/.. | right | out": {
+  "words": [
+   "via"
+  ],
+  "answer": "/w/3/2/1/base-old/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 4766,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-weakly_canonical | there | link through link/.. | right | in": {
+  "words": [
+   "via",
+   "abs-in"
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 581,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-weakly_canonical | there | link, then .. | right | out": {
+  "words": [
+   "out",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base-old",
+  "end": "there",
+  "place": "/w/3/2/1/base-old",
+  "n": 1447,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cpp-weakly_canonical | there | link, then .. | right | in": {
+  "words": [
+   "in",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 857,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cpp-weakly_canonical | there | names only | right | in": {
+  "words": [
+   "dir"
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 160,
+  "links": {}
+ },
+ "cs-resolvelinktarget | new | .. | barred | in": {
+  "words": [
+   "dir",
+   "..",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 10,
+  "links": {}
+ },
+ "cs-resolvelinktarget | new | .. | right | out": {
+  "words": [
+   "..",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/new",
+  "n": 44,
+  "links": {}
+ },
+ "cs-resolvelinktarget | new | link | barred | in": {
+  "words": [
+   "in",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/dir/new",
+  "n": 409,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cs-resolvelinktarget | new | link | right | out": {
+  "words": [
+   "out",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 569,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cs-resolvelinktarget | new | link through link/.. | barred | in": {
+  "words": [
+   "via",
+   "abs-in",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 30,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cs-resolvelinktarget | new | link through link/.. | right | out": {
+  "words": [
+   "via",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 346,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cs-resolvelinktarget | new | link to nothing | escape | out": {
+  "words": [
+   "out",
+   "dead-in"
+  ],
+  "answer": "/w/3/2/1/base/out/dir/gone",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/dir/gone",
+  "n": 1738,
+  "links": {
+   "out": "../base-old/dir",
+   "dead-in": "dir/gone"
+  }
+ },
+ "cs-resolvelinktarget | new | link to nothing | barred | in": {
+  "words": [
+   "..",
+   "abs-in",
+   "dead-in"
+  ],
+  "answer": "/w/3/2/1/abs-in/dir/gone",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/dir/gone",
+  "n": 23,
+  "links": {
+   "abs-in": "/w/3/2/1/base/dir",
+   "dead-in": "dir/gone"
+  }
+ },
+ "cs-resolvelinktarget | new | link to nothing | right | out": {
+  "words": [
+   "dead-out"
+  ],
+  "answer": "/w/3/2/1/base-old/gone",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/gone",
+  "n": 686,
+  "links": {
+   "dead-out": "../base-old/gone"
+  }
+ },
+ "cs-resolvelinktarget | new | link to nothing | right | in": {
+  "words": [
+   "dead-in"
+  ],
+  "answer": "/w/3/2/1/base/dir/gone",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/gone",
+  "n": 481,
+  "links": {
+   "dead-in": "dir/gone"
+  }
+ },
+ "cs-resolvelinktarget | new | link, then .. | barred | in": {
+  "words": [
+   "in",
+   "..",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 61,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cs-resolvelinktarget | new | link, then .. | right | out": {
+  "words": [
+   "out",
+   "..",
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base-old/new",
+  "n": 83,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cs-resolvelinktarget | new | names only | barred | in": {
+  "words": [
+   "new"
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 58,
+  "links": {}
+ },
+ "cs-resolvelinktarget | there | .. | right | out": {
+  "words": [
+   ".."
+  ],
+  "answer": "/w/3/2/1",
+  "end": "there",
+  "place": "/w/3/2/1",
+  "n": 202,
+  "links": {}
+ },
+ "cs-resolvelinktarget | there | .. | right | in": {
+  "words": [
+   "dir",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base",
+  "end": "there",
+  "place": "/w/3/2/1/base",
+  "n": 63,
+  "links": {}
+ },
+ "cs-resolvelinktarget | there | link | escape | out": {
+  "words": [
+   "out",
+   "dir"
+  ],
+  "answer": "/w/3/2/1/base/out/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir/dir",
+  "n": 3763,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cs-resolvelinktarget | there | link | barred | in": {
+  "words": [
+   "..",
+   "abs-in",
+   "dir"
+  ],
+  "answer": "/w/3/2/1/abs-in/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir/dir",
+  "n": 133,
+  "links": {
+   "abs-in": "/w/3/2/1/base/dir"
+  }
+ },
+ "cs-resolvelinktarget | there | link | right | out": {
+  "words": [
+   "out"
+  ],
+  "answer": "/w/3/2/1/base-old/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 2032,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cs-resolvelinktarget | there | link | right | in": {
+  "words": [
+   "in"
+  ],
+  "answer": "/w/3/2/1/base/dir/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir/dir",
+  "n": 3564,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cs-resolvelinktarget | there | link through link/.. | escape | out": {
+  "words": [
+   "via"
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 4006,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cs-resolvelinktarget | there | link through link/.. | barred | in": {
+  "words": [
+   "..",
+   "via",
+   "abs-in",
+   "dir"
+  ],
+  "answer": "/w/3/2/1/via/abs-in/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir/dir",
+  "n": 8,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cs-resolvelinktarget | there | link through link/.. | right | out": {
+  "words": [
+   "via",
+   "abs-out"
+  ],
+  "answer": "/w/3/2/1/base-old/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 760,
+  "links": {
+   "via": "out/../dir",
+   "abs-out": "/w/3/2/1/base-old/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cs-resolvelinktarget | there | link through link/.. | right | in": {
+  "words": [
+   "via",
+   "abs-in"
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 573,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cs-resolvelinktarget | there | link, then .. | escape | out": {
+  "words": [
+   "out",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base",
+  "end": "there",
+  "place": "/w/3/2/1/base-old",
+  "n": 1044,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "cs-resolvelinktarget | there | link, then .. | barred | in": {
+  "words": [
+   "in",
+   "..",
+   "up"
+  ],
+  "answer": "/w/3/2/1",
+  "end": "there",
+  "place": "/w/3/2/1/base",
+  "n": 63,
+  "links": {
+   "in": "dir/dir",
+   "up": ".."
+  }
+ },
+ "cs-resolvelinktarget | there | link, then .. | right | out": {
+  "words": [
+   "in",
+   "..",
+   "out"
+  ],
+  "answer": "/w/3/2/base-old/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 403,
+  "links": {
+   "in": "dir/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "cs-resolvelinktarget | there | link, then .. | right | in": {
+  "words": [
+   "in",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 794,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "cs-resolvelinktarget | there | names only | right | in": {
+  "words": [
+   "dir"
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 160,
+  "links": {}
+ },
+ "perl-realpath | new | .. | barred | in": {
+  "words": [
+   "dir",
+   "..",
+   "new",
+   ""
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 1,
+  "links": {}
+ },
+ "perl-realpath | new | .. | right | out": {
+  "words": [
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/new",
+  "end": "new",
+  "place": "/w/3/2/1/new",
+  "n": 44,
+  "links": {}
+ },
+ "perl-realpath | new | .. | right | in": {
+  "words": [
+   "dir",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 9,
+  "links": {}
+ },
+ "perl-realpath | new | link | barred | in": {
+  "words": [
+   "in",
+   "new",
+   ""
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/dir/new",
+  "n": 41,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "perl-realpath | new | link | right | out": {
+  "words": [
+   "out",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base-old/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 569,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "perl-realpath | new | link | right | in": {
+  "words": [
+   "in",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/dir/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/dir/new",
+  "n": 368,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "perl-realpath | new | link through link/.. | barred | in": {
+  "words": [
+   "via",
+   "abs-in",
+   "new",
+   ""
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 1,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "perl-realpath | new | link through link/.. | right | out": {
+  "words": [
+   "via",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base-old/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 346,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "perl-realpath | new | link through link/.. | right | in": {
+  "words": [
+   "via",
+   "abs-in",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 29,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "perl-realpath | new | link to nothing | right | out": {
+  "words": [
+   "dead-out"
+  ],
+  "answer": "/w/3/2/1/base-old/gone",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/gone",
+  "n": 2424,
+  "links": {
+   "dead-out": "../base-old/gone"
+  }
+ },
+ "perl-realpath | new | link to nothing | right | in": {
+  "words": [
+   "dead-in"
+  ],
+  "answer": "/w/3/2/1/base/dir/gone",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/gone",
+  "n": 504,
+  "links": {
+   "dead-in": "dir/gone"
+  }
+ },
+ "perl-realpath | new | link, then .. | barred | in": {
+  "words": [
+   "in",
+   "..",
+   "new",
+   ""
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 3,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "perl-realpath | new | link, then .. | right | out": {
+  "words": [
+   "out",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base-old/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/new",
+  "n": 83,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "perl-realpath | new | link, then .. | right | in": {
+  "words": [
+   "in",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 58,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "perl-realpath | new | names only | barred | in": {
+  "words": [
+   "new",
+   ""
+  ],
+  "answer": null,
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 18,
+  "links": {}
+ },
+ "perl-realpath | new | names only | right | in": {
+  "words": [
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 40,
+  "links": {}
+ },
+ "perl-realpath | there | .. | right | out": {
+  "words": [
+   ".."
+  ],
+  "answer": "/w/3/2/1",
+  "end": "there",
+  "place": "/w/3/2/1",
+  "n": 202,
+  "links": {}
+ },
+ "perl-realpath | there | .. | right | in": {
+  "words": [
+   "dir",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base",
+  "end": "there",
+  "place": "/w/3/2/1/base",
+  "n": 63,
+  "links": {}
+ },
+ "perl-realpath | there | link | right | out": {
+  "words": [
+   "out"
+  ],
+  "answer": "/w/3/2/1/base-old/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 5795,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "perl-realpath | there | link | right | in": {
+  "words": [
+   "in"
+  ],
+  "answer": "/w/3/2/1/base/dir/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir/dir",
+  "n": 3697,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "perl-realpath | there | link through link/.. | right | out": {
+  "words": [
+   "via"
+  ],
+  "answer": "/w/3/2/1/base-old/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 4766,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "perl-realpath | there | link through link/.. | right | in": {
+  "words": [
+   "via",
+   "abs-in"
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 581,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "perl-realpath | there | link, then .. | right | out": {
+  "words": [
+   "out",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base-old",
+  "end": "there",
+  "place": "/w/3/2/1/base-old",
+  "n": 1447,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "perl-realpath | there | link, then .. | right | in": {
+  "words": [
+   "in",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 857,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "perl-realpath | there | names only | right | in": {
+  "words": [
+   "dir"
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 160,
+  "links": {}
+ },
+ "python-realpath | new | .. | right | out": {
+  "words": [
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/new",
+  "end": "new",
+  "place": "/w/3/2/1/new",
+  "n": 44,
+  "links": {}
+ },
+ "python-realpath | new | .. | right | in": {
+  "words": [
+   "dir",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 10,
+  "links": {}
+ },
+ "python-realpath | new | link | right | out": {
+  "words": [
+   "out",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base-old/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 569,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "python-realpath | new | link | right | in": {
+  "words": [
+   "in",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/dir/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/dir/new",
+  "n": 409,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "python-realpath | new | link through link/.. | right | out": {
+  "words": [
+   "via",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base-old/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/dir/new",
+  "n": 346,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "python-realpath | new | link through link/.. | right | in": {
+  "words": [
+   "via",
+   "abs-in",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 30,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "python-realpath | new | link to nothing | right | out": {
+  "words": [
+   "dead-out"
+  ],
+  "answer": "/w/3/2/1/base-old/gone",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/gone",
+  "n": 2424,
+  "links": {
+   "dead-out": "../base-old/gone"
+  }
+ },
+ "python-realpath | new | link to nothing | right | in": {
+  "words": [
+   "dead-in"
+  ],
+  "answer": "/w/3/2/1/base/dir/gone",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/gone",
+  "n": 504,
+  "links": {
+   "dead-in": "dir/gone"
+  }
+ },
+ "python-realpath | new | link, then .. | right | out": {
+  "words": [
+   "out",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base-old/new",
+  "end": "new",
+  "place": "/w/3/2/1/base-old/new",
+  "n": 83,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "python-realpath | new | link, then .. | right | in": {
+  "words": [
+   "in",
+   "..",
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/dir/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/dir/new",
+  "n": 61,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "python-realpath | new | names only | right | in": {
+  "words": [
+   "new"
+  ],
+  "answer": "/w/3/2/1/base/new",
+  "end": "new",
+  "place": "/w/3/2/1/base/new",
+  "n": 58,
+  "links": {}
+ },
+ "python-realpath | there | .. | right | out": {
+  "words": [
+   ".."
+  ],
+  "answer": "/w/3/2/1",
+  "end": "there",
+  "place": "/w/3/2/1",
+  "n": 202,
+  "links": {}
+ },
+ "python-realpath | there | .. | right | in": {
+  "words": [
+   "dir",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base",
+  "end": "there",
+  "place": "/w/3/2/1/base",
+  "n": 63,
+  "links": {}
+ },
+ "python-realpath | there | link | right | out": {
+  "words": [
+   "out"
+  ],
+  "answer": "/w/3/2/1/base-old/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 5795,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "python-realpath | there | link | right | in": {
+  "words": [
+   "in"
+  ],
+  "answer": "/w/3/2/1/base/dir/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir/dir",
+  "n": 3697,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "python-realpath | there | link through link/.. | right | out": {
+  "words": [
+   "via"
+  ],
+  "answer": "/w/3/2/1/base-old/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base-old/dir",
+  "n": 4766,
+  "links": {
+   "via": "out/../dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "python-realpath | there | link through link/.. | right | in": {
+  "words": [
+   "via",
+   "abs-in"
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 581,
+  "links": {
+   "via": "out/../dir",
+   "abs-in": "/w/3/2/1/base/dir",
+   "out": "../base-old/dir"
+  }
+ },
+ "python-realpath | there | link, then .. | right | out": {
+  "words": [
+   "out",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base-old",
+  "end": "there",
+  "place": "/w/3/2/1/base-old",
+  "n": 1447,
+  "links": {
+   "out": "../base-old/dir"
+  }
+ },
+ "python-realpath | there | link, then .. | right | in": {
+  "words": [
+   "in",
+   ".."
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 857,
+  "links": {
+   "in": "dir/dir"
+  }
+ },
+ "python-realpath | there | names only | right | in": {
+  "words": [
+   "dir"
+  ],
+  "answer": "/w/3/2/1/base/dir",
+  "end": "there",
+  "place": "/w/3/2/1/base/dir",
+  "n": 160,
+  "links": {}
+ }
+}

@@ -1,0 +1,8 @@
+kind = "answers"
+print = "column"
+data = "derived/answers.json"
+title = "Functions give three answers to one path, and only one is where the file ends up"
+holds = "one.wrong.v > 0 and tile.nothing.nothing.v == 3 and tile.text.nothing.v == 3 and tile.exists.nothing.v == 2 and tile.all.nothing.v == 0"
+subtitle = "What each function says about a link whose target does not exist yet"
+note = "The link lies in the folder base and points to a file in its neighbour that is not there yet."
+alt = "One path, a link to nothing. Functions that read the text, and also Java's getCanonicalPath and weakly_canonical of C++, name a place inside the folder. C's realpath and others report an error. Python's and the shell's realpath name the place outside, and that is where the kernel creates the file."

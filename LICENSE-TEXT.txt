@@ -1,0 +1,10 @@
+The text, data and figures of this repository are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+The programs are under the MIT licence (LICENSE-CODE.txt): everything in harness/, recipes/, tests/ and tools/, all .py and .sh files, and paper-kit/ but for the parts named below. You may copy a recipe into your own program under it.
+
+Parts by others:
+
+- docs.toml: short quotes of documentation, each with its address. They belong to their authors. The CWE entry is by The MITRE Corporation.
+- paper-kit/fonts/: Geist, JetBrains Mono and Source Serif 4, under the SIL Open Font Licence 1.1; its text lies beside them.
+- paper-kit/styles/ieee.csl: from the Citation Style Language project, under CC BY-SA 3.0.

@@ -1,0 +1,117 @@
+{
+ "c-realpath": {
+  "links": "all",
+  "found": true
+ },
+ "cpp-lexically_normal": {
+  "links": "none",
+  "found": true
+ },
+ "cpp-weakly_canonical": {
+  "links": "all",
+  "found": true
+ },
+ "cpp-canonical": {
+  "links": "all",
+  "found": true
+ },
+ "cs-getfullpath": {
+  "links": "silent",
+  "found": true
+ },
+ "cs-resolvelinktarget": {
+  "links": "last",
+  "found": true
+ },
+ "go-clean": {
+  "links": "none",
+  "found": true
+ },
+ "go-evalsymlinks": {
+  "links": "all",
+  "found": true
+ },
+ "java-normalize": {
+  "links": "none",
+  "found": true
+ },
+ "java-torealpath": {
+  "links": "all",
+  "found": true
+ },
+ "java-getcanonicalpath": {
+  "links": "all",
+  "found": true
+ },
+ "node-resolve": {
+  "links": "silent",
+  "found": true
+ },
+ "node-realpath": {
+  "links": "all",
+  "found": true
+ },
+ "perl-realpath": {
+  "links": "all",
+  "found": true
+ },
+ "perl-fast_abs_path": {
+  "links": "all",
+  "found": true
+ },
+ "php-realpath": {
+  "links": "all",
+  "found": true
+ },
+ "python-normpath": {
+  "links": "none",
+  "found": true
+ },
+ "python-realpath": {
+  "links": "all",
+  "found": true
+ },
+ "python-resolve": {
+  "links": "all",
+  "found": true
+ },
+ "ruby-expand_path": {
+  "links": "silent",
+  "found": true
+ },
+ "ruby-cleanpath": {
+  "links": "none",
+  "found": true
+ },
+ "ruby-realpath": {
+  "links": "all",
+  "found": true
+ },
+ "ruby-realdirpath": {
+  "links": "all",
+  "found": true
+ },
+ "rust-canonicalize": {
+  "links": "all",
+  "found": true
+ },
+ "shell-realpath": {
+  "links": "all",
+  "found": true
+ },
+ "shell-realpath-ms": {
+  "links": "none",
+  "found": true
+ },
+ "cwe-22": {
+  "links": "all",
+  "found": true,
+  "names": [
+   "c-realpath",
+   "java-getcanonicalpath",
+   "cs-getfullpath",
+   "perl-realpath",
+   "php-realpath"
+  ]
+ }
+}
