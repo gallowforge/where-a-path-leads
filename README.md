@@ -43,7 +43,7 @@ Needs Linux on x86-64 with `bubblewrap`, `systemd`, `zstd`, `poppler`, `python3`
 | `paper/`, `paper-kit/` | text, figures and their data; the program that sets the paper and checks it |
 | `SHA256SUMS` | the hash of every file here: `sha256sum -c SHA256SUMS` |
 
-The stamp shows that the plan existed when the public servers took its hash, six seconds before the run began. That is too close for the public record to show the order; that the plan came first rests on our own log. What changed from the plan is in the paper.
+The stamp shows that the plan existed when the public servers took its hash, a few seconds before the run began. That is too close for the public record to show the order; that the plan came first rests on our own log. What changed from the plan is in the paper.
 
 ## Who
 
